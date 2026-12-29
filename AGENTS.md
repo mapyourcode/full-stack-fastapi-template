@@ -2,7 +2,7 @@
 <!-- Kept current by MapYourCode from the map in context/. Edits inside this block are replaced at the next refresh; the rest of this file is yours and is never changed. -->
 ## System map (kept current by MapYourCode)
 
-Read on 2026-12-28. Each line points to the map file that cites every item to the file and line it was read from.
+Read from commit `7578e890e346` on 2026-12-28. Each line points to the map file that cites every item to the file and line it was read from.
 
 - 23 endpoints in 1 service: `context/services/index.md`
 - 2 tables in 1 data store: `context/data/schema.md`

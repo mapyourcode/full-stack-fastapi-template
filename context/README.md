@@ -5,16 +5,6 @@ confidence: medium
 sources: []
 ---
 
-<!-- open-parts -->
-## Parts of this Code Map are still open
-
-We sent this Code Map of mapyourcode/full-stack-fastapi-template, at commit 7578e89, on 29 December 2026 because the delivery time was up. These parts are not finished:
-
-- Not read yet: tables
-
-If something is missing from these parts, it may still be in your code. We are still working on them and will email you the completed Code Map. There is nothing to pay and nothing you need to do.
-<!-- /open-parts -->
-
 # Start here: the MapYourCode map of full-stack-fastapi-template
 
 This folder describes full-stack-fastapi-template as its code was on 2026-12-28, read by code readers, with an AI model for parts they miss; rows read by AI are marked (engine 0.1.0). Every statement cites a file and line in the repository; anything that could not be read is listed as not determined rather than guessed. No data values, secrets or personal data are copied, only the names of columns and settings.
