@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "medium",
+  "layers": [
+    {
+      "layer": "business",
+      "status": "built",
+      "confidence": "medium",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "business/glossary.md",
+        "business/index.json",
+        "business/rules.md"
+      ]
+    },
+    {
+      "layer": "experience",
+      "status": "built",
+      "confidence": "high",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "experience/components.md",
+        "experience/index.json",
+        "experience/screens.md"
+      ]
+    },
+    {
+      "layer": "services",
+      "status": "built",
+      "confidence": "high",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "services/index.json",
+        "services/index.md"
+      ]
+    },
+    {
+      "layer": "data",
+      "status": "built",
+      "confidence": "high",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "data/index.json",
+        "data/pii.md",
+        "data/schema.md"
+      ]
+    },
+    {
+      "layer": "integration",
+      "status": "built",
+      "confidence": "high",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "integration/dependency-map.md",
+        "integration/index.json",
+        "integration/interfaces.md"
+      ]
+    },
+    {
+      "layer": "infra",
+      "status": "built",
+      "confidence": "high",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "infra/environments.md",
+        "infra/index.json",
+        "infra/runbook.md"
+      ]
+    }
+  ],
+  "summary": {
+    "units": 4,
+    "services": 1,
+    "endpoints": 23,
+    "endpoints_by_protocol": {
+      "http": 23
+    },
+    "languages": {
+      "JavaScript": 1,
+      "Python": 1,
+      "TypeScript": 2
+    },
+    "code_languages": [
+      "Python",
+      "TypeScript"
+    ],
+    "data_stores": 1,
+    "tables": 2,
+    "files_and_folders": 0,
+    "personal_data_fields": 2,
+    "personal_data_by_category": {
+      "contact": 1,
+      "name": 1
+    },
+    "credential_fields": 1,
+    "deploy_components": {
+      "ci-pipeline": 14,
+      "compose-service": 10,
+      "container-image": 2
+    },
+    "environments": 1,
+    "runbook_commands": 72,
+    "calls": 0,
+    "outside_systems": [
+      "PostgreSQL",
+      "SMTP email server",
+      "Sentry"
+    ],
+    "connectors_offered": 0,
+    "outside_addresses": 1,
+    "data_volumes": [],
+    "stores_outside": [],
+    "volume_db_files": [],
+    "bundled_caches": [],
+    "cache_streams": false,
+    "redis_role": "",
+    "backup_volumes": [],
+    "db_folders": [],
+    "local_folders": [],
+    "file_backends": [],
+    "storage_default": [],
+    "event_channels": 0,
+    "screens": 8,
+    "unread_templates": 0,
+    "screens_by_unit": {
+      "frontend": 8
+    },
+    "business_rules": 57,
+    "glossary_terms": 7,
+    "unknowns": 0,
+    "deliberately_not_read": 0
+  },
+  "components": [
+    {
+      "id": "unit:fastapi-full-stack-template:.",
+      "kind": "package",
+      "name": "fastapi-full-stack-template",
+      "path": ".",
+      "language": "JavaScript",
+      "frameworks": [],
+      "endpoints": 0,
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "\"fastapi-full-stack-template\""
+        }
+      ]
+    },
+    {
+      "id": "unit:app:backend",
+      "kind": "service",
+      "name": "app",
+      "path": "backend",
+      "language": "Python",
+      "frameworks": [
+        "fastapi"
+      ],
+      "endpoints": 23,
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "app"
+        }
+      ]
+    },
+    {
+      "id": "unit:frontend:frontend",
+      "kind": "package",
+      "name": "frontend",
+      "path": "frontend",
+      "language": "TypeScript",
+      "frameworks": [],
+      "endpoints": 0,
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "\"frontend\""
+        }
+      ]
+    },
+    {
+      "id": "unit:emails:packages/react-email",
+      "kind": "package",
+      "name": "emails",
+      "path": "packages/react-email",
+      "language": "TypeScript",
+      "frameworks": [],
+      "endpoints": 0,
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "\"emails\""
+        }
+      ]
+    }
+  ],
+  "data_stores": [
+    {
+      "id": "store:sqlalchemy (backend/app)",
+      "name": "sqlalchemy (backend/app)",
+      "kind": "sqlalchemy",
+      "dialect": "unknown",
+      "path": "backend/app",
+      "tables": 2,
+      "personal_data_fields": 2,
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "unit:app:backend",
+      "to": "store:sqlalchemy (backend/app)",
+      "relation": "schema-defined-in",
+      "detail": "backend/app is inside app (backend)",
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "app"
+        },
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ]
+    },
+    {
+      "from": "unit:app:backend",
+      "to": "image:backend/Dockerfile",
+      "relation": "container-image-in",
+      "detail": "backend/Dockerfile is inside app (backend)",
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "app"
+        },
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "from": "unit:frontend:frontend",
+      "to": "image:frontend/Dockerfile.playwright",
+      "relation": "container-image-in",
+      "detail": "frontend/Dockerfile.playwright is inside frontend (frontend)",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "\"frontend\""
+        },
+        {
+          "file": "frontend/Dockerfile.playwright",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "FROM"
+        }
+      ]
+    }
+  ],
+  "environments": [
+    {
+      "name": "deploy",
+      "sources": [
+        "compose file"
+      ],
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "services:"
+        }
+      ]
+    }
+  ],
+  "calls": [],
+  "screens": [
+    {
+      "unit": "unit:frontend:frontend",
+      "route": "/",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 68,
+          "line_end": 68,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "unit": "unit:frontend:frontend",
+      "route": "/admin",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 73,
+          "line_end": 73,
+          "token": "/admin"
+        }
+      ]
+    },
+    {
+      "unit": "unit:frontend:frontend",
+      "route": "/items",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 74,
+          "line_end": 74,
+          "token": "/items"
+        }
+      ]
+    },
+    {
+      "unit": "unit:frontend:frontend",
+      "route": "/login",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 69,
+          "line_end": 69,
+          "token": "/login"
+        }
+      ]
+    },
+    {
+      "unit": "unit:frontend:frontend",
+      "route": "/recover-password",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 70,
+          "line_end": 70,
+          "token": "/recover-password"
+        }
+      ]
+    },
+    {
+      "unit": "unit:frontend:frontend",
+      "route": "/reset-password",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 71,
+          "line_end": 71,
+          "token": "/reset-password"
+        }
+      ]
+    },
+    {
+      "unit": "unit:frontend:frontend",
+      "route": "/settings",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 75,
+          "line_end": 75,
+          "token": "/settings"
+        }
+      ]
+    },
+    {
+      "unit": "unit:frontend:frontend",
+      "route": "/signup",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 72,
+          "line_end": 72,
+          "token": "/signup"
+        }
+      ]
+    }
+  ],
+  "unknowns": [],
+  "about": [],
+  "endpoint_areas": [
+    {
+      "service": "app",
+      "area": "users",
+      "count": 10
+    },
+    {
+      "service": "app",
+      "area": "items",
+      "count": 5
+    },
+    {
+      "service": "app",
+      "area": "login",
+      "count": 2
+    },
+    {
+      "service": "app",
+      "area": "utils",
+      "count": 2
+    },
+    {
+      "service": "app",
+      "area": "password-recovery",
+      "count": 1
+    },
+    {
+      "service": "app",
+      "area": "password-recovery-html-content",
+      "count": 1
+    },
+    {
+      "service": "app",
+      "area": "private",
+      "count": 1
+    },
+    {
+      "service": "app",
+      "area": "reset-password",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "unit": "fastapi-full-stack-template",
+  "path": ".",
+  "language": "JavaScript",
+  "frameworks": [],
+  "kind": "package",
+  "evidence": [
+    {
+      "file": "package.json",
+      "line_start": 2,
+      "line_end": 2,
+      "token": "\"fastapi-full-stack-template\""
+    }
+  ],
+  "endpoints": [],
+  "screens": [],
+  "calls_out": [],
+  "called_by": [],
+  "systems": [
+    {
+      "system": "PostgreSQL",
+      "category": "database",
+      "evidence": [
+        {
+          "file": ".env",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "POSTGRES_PASSWORD"
+        }
+      ]
+    },
+    {
+      "system": "SMTP email server",
+      "category": "email",
+      "evidence": [
+        {
+          "file": ".env",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "SMTP_HOST"
+        }
+      ]
+    },
+    {
+      "system": "Sentry",
+      "category": "observability",
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "SENTRY_DSN"
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "depends_on": [],
+  "uses_data": [],
+  "data_stores": [],
+  "deploy": [],
+  "commands": [
+    {
+      "category": "test",
+      "command": "bun run --filter frontend test",
+      "where": "npm script `test` in package.json",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "\"test\""
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "curl http://localhost:8000",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml, step \"Test frontend is up\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 28,
+          "line_end": 28,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "curl http://localhost:8000/api/v1/utils/health-check",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml, step \"Test backend is up\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "bunx playwright merge-reports --reporter html ./all-blob-reports",
+      "where": "CI job `merge-playwright-reports` in .github/workflows/playwright.yml, step \"Merge into HTML Report\", in frontend",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 116,
+          "line_end": 116,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "docker compose run --rm playwright bunx playwright test --fail-on-flaky-tests --trace=retain-on-failure --shard=${{ matrix.shardIndex }}/${{ matrix.shardTotal }}",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml, step \"Run Playwright tests\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 81,
+          "line_end": 81,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bun ci",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Install frontend dependencies\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bun ci",
+      "where": "CI job `merge-playwright-reports` in .github/workflows/playwright.yml, step \"Install dependencies\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 108,
+          "line_end": 108,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "uv sync --all-packages",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Install backend dependencies\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 57,
+          "line_end": 57,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bun ci",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Install frontend dependencies\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 59,
+          "line_end": 59,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bun ci",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml, in frontend",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 74,
+          "line_end": 74,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bun install",
+      "where": "development.md code block",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "bun"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "uv run prek install -f",
+      "where": "development.md code block",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 119,
+          "line_end": 119,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "docker compose -f compose.yml -f compose.deploy.yml build",
+      "where": "CI job `deploy` in .github/workflows/deploy-docker-compose.yml, step \"Build\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "bun run --filter frontend build",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Build frontend\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "docker compose build",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "run"
+        }
+      ]
+    }
+  ],
+  "commands_total": 58,
+  "get_started": [
+    {
+      "step": "Install",
+      "command": "uv sync",
+      "where": "development.md code block",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "step": "Run",
+      "command": "uv run bash scripts/prestart.sh",
+      "where": "development.md code block",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "step": "Deploy",
+      "command": "uv run fastapi deploy",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Deploy to FastAPI Cloud\"",
+      "derived": false,
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 51,
+          "line_end": 51,
+          "token": "run"
+        }
+      ]
+    }
+  ],
+  "ci_settings": [
+    "ARTIFACT_ID",
+    "BASE_BRANCH",
+    "BUMP",
+    "CAN_PUSH",
+    "DOMAIN",
+    "FASTAPI_CLOUD_APP_ID",
+    "FASTAPI_CLOUD_TOKEN",
+    "GH_TOKEN",
+    "GITHUB_CONTEXT",
+    "PUBLISH_COVERAGE",
+    "RELEASE_DATE",
+    "VERSION"
+  ],
+  "settings": [
+    "ADMINER_DESIGN",
+    "CI",
+    "DATABASE_URL",
+    "EMAILS_FROM_EMAIL",
+    "FASTAPI_TIMEOUT_KEEP_ALIVE",
+    "FIRST_SUPERUSER",
+    "FIRST_SUPERUSER_PASSWORD",
+    "FRONTEND_HOST",
+    "MAILPIT_HOST",
+    "PLAYWRIGHT_BASE_URL",
+    "PLAYWRIGHT_HTML_HOST",
+    "POSTGRES_DB",
+    "POSTGRES_PASSWORD",
+    "PROJECT_NAME",
+    "SECRET_KEY",
+    "SENTRY_DSN",
+    "SMTP_HOST",
+    "SMTP_PASSWORD",
+    "SMTP_USER",
+    "VITE_API_URL"
+  ],
+  "rules": [],
+  "terms": [],
+  "test_frameworks": [],
+  "test_folders": [
+    "backend/tests",
+    "frontend/tests"
+  ],
+  "conventions": [
+    {
+      "tool": "pre-commit hooks",
+      "file": ".pre-commit-config.yaml",
+      "evidence": [
+        {
+          "file": ".pre-commit-config.yaml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "#"
+        }
+      ]
+    }
+  ],
+  "not_determined": [],
+  "slug": "fastapi-full-stack-template"
+}

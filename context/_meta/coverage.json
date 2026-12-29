@@ -1,0 +1,152 @@
+{
+  "engine_version": "0.1.0",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "layers": [
+    {
+      "confidence": "medium",
+      "counts": {
+        "files_seen": 247,
+        "files_with_rules": {
+          "python": 2,
+          "typescript": 14
+        },
+        "rules_by_kind": {
+          "allowed-values": 5,
+          "field": 50,
+          "guard": 2
+        },
+        "rules_by_source": {
+          "pydantic": 21,
+          "union": 5,
+          "zod": 31
+        }
+      },
+      "error": "",
+      "files": [
+        "business/glossary.md",
+        "business/index.json",
+        "business/rules.md"
+      ],
+      "layer": "business",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "high",
+      "counts": {
+        "files_read": {
+          "SPA router": 17,
+          "TanStack Router route tree": 1
+        },
+        "files_seen": 247,
+        "screens_by_kind": {
+          "spa-route": 8
+        }
+      },
+      "error": "",
+      "files": [
+        "experience/components.md",
+        "experience/index.json",
+        "experience/screens.md"
+      ],
+      "layer": "experience",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "high",
+      "counts": {
+        "files_parsed": {
+          "python": 28,
+          "typescript": 96
+        },
+        "files_seen": 247,
+        "files_skipped": {
+          "tests": 27,
+          "type declarations": 1
+        }
+      },
+      "error": "",
+      "files": [
+        "services/index.json",
+        "services/index.md"
+      ],
+      "layer": "services",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "high",
+      "counts": {
+        "columns": 12,
+        "files_read": {
+          "python (alembic migrations, history of the models)": 5,
+          "python (sqlalchemy models)": 7
+        },
+        "files_seen": 247,
+        "foreign_keys": 1,
+        "stores": 1,
+        "tables": 2
+      },
+      "error": "",
+      "files": [
+        "data/index.json",
+        "data/pii.md",
+        "data/schema.md"
+      ],
+      "layer": "data",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "high",
+      "counts": {
+        "files_read": {
+          "http call sites": 0,
+          "manifests": 4,
+          "outside-system signals": 14,
+          "source files": 124
+        },
+        "files_seen": 247
+      },
+      "error": "",
+      "files": [
+        "integration/dependency-map.md",
+        "integration/index.json",
+        "integration/interfaces.md"
+      ],
+      "layer": "integration",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "high",
+      "counts": {
+        "components_by_kind": {
+          "ci-pipeline": 14,
+          "compose-service": 10,
+          "container-image": 2
+        },
+        "files_read": {
+          "Dockerfile": 2,
+          "README / CONTRIBUTING commands": 1,
+          "compose": 3,
+          "github-actions": 14,
+          "package.json scripts": 3
+        },
+        "files_seen": 247
+      },
+      "error": "",
+      "files": [
+        "infra/environments.md",
+        "infra/index.json",
+        "infra/runbook.md"
+      ],
+      "layer": "infra",
+      "status": "built",
+      "unknowns": []
+    }
+  ],
+  "repo": "full-stack-fastapi-template",
+  "schema_version": 1
+}

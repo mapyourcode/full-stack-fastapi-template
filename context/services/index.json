@@ -1,0 +1,1634 @@
+{
+  "schema_version": 1,
+  "layer": "services",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "high",
+  "sources": [
+    "backend/app/api/main.py",
+    "backend/app/api/routes/items.py",
+    "backend/app/api/routes/login.py",
+    "backend/app/api/routes/private.py",
+    "backend/app/api/routes/users.py",
+    "backend/app/api/routes/utils.py",
+    "backend/app/main.py",
+    "backend/pyproject.toml",
+    "frontend/package.json",
+    "package.json",
+    "packages/react-email/package.json"
+  ],
+  "services": [
+    {
+      "name": "fastapi-full-stack-template",
+      "aliases": [],
+      "path": ".",
+      "kind": "package",
+      "ecosystem": "node",
+      "language": "JavaScript",
+      "frameworks": [],
+      "endpoint_count": 0,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "\"fastapi-full-stack-template\""
+        }
+      ]
+    },
+    {
+      "name": "app",
+      "aliases": [
+        "backend"
+      ],
+      "path": "backend",
+      "kind": "service",
+      "ecosystem": "python",
+      "language": "Python",
+      "frameworks": [
+        "fastapi"
+      ],
+      "endpoint_count": 23,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "app"
+        },
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "fastapi"
+        }
+      ]
+    },
+    {
+      "name": "frontend",
+      "aliases": [],
+      "path": "frontend",
+      "kind": "package",
+      "ecosystem": "node",
+      "language": "TypeScript",
+      "frameworks": [],
+      "endpoint_count": 0,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "\"frontend\""
+        }
+      ]
+    },
+    {
+      "name": "emails",
+      "aliases": [
+        "react-email"
+      ],
+      "path": "packages/react-email",
+      "kind": "package",
+      "ecosystem": "node",
+      "language": "TypeScript",
+      "frameworks": [],
+      "endpoint_count": 0,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "\"emails\""
+        }
+      ]
+    }
+  ],
+  "endpoints": [
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/api/v1/items",
+      "raw": "/",
+      "framework": "fastapi",
+      "handler": "read_items",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "/"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 15,
+                "line_end": 15,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 15,
+                "line_end": 15,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/items",
+      "raw": "/",
+      "framework": "fastapi",
+      "handler": "create_item",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "/"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 63,
+                "line_end": 63,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 63,
+                "line_end": 63,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "DELETE",
+      "path": "/api/v1/items/{id}",
+      "raw": "/{id}",
+      "framework": "fastapi",
+      "handler": "delete_item",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 99,
+          "line_end": 99,
+          "token": "/{id}"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 101,
+                "line_end": 101,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 101,
+                "line_end": 101,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/api/v1/items/{id}",
+      "raw": "/{id}",
+      "framework": "fastapi",
+      "handler": "read_item",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 48,
+          "line_end": 48,
+          "token": "/{id}"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 49,
+                "line_end": 49,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 49,
+                "line_end": 49,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "PUT",
+      "path": "/api/v1/items/{id}",
+      "raw": "/{id}",
+      "framework": "fastapi",
+      "handler": "update_item",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 75,
+          "line_end": 75,
+          "token": "/{id}"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 78,
+                "line_end": 78,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/items.py",
+                "line_start": 79,
+                "line_end": 79,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/login/access-token",
+      "raw": "/login/access-token",
+      "framework": "fastapi",
+      "handler": "login_access_token",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "/login/access-token"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "none",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/login.py",
+                "line_start": 25,
+                "line_end": 25,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "OAuth2PasswordRequestForm",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/login.py",
+                "line_start": 25,
+                "line_end": 25,
+                "token": "OAuth2PasswordRequestForm"
+              }
+            ]
+          }
+        ]
+      },
+      "open_mark": {
+        "decorator": "no login dependency",
+        "on": "route",
+        "guards_beside": [],
+        "evidence": [
+          {
+            "file": "backend/app/api/routes/login.py",
+            "line_start": 23,
+            "line_end": 23,
+            "token": "/login/access-token"
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/login/test-token",
+      "raw": "/login/test-token",
+      "framework": "fastapi",
+      "handler": "test_token",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "/login/test-token"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/login.py",
+                "line_start": 46,
+                "line_end": 46,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/password-recovery-html-content/{email}",
+      "raw": "/password-recovery-html-content/{email}",
+      "framework": "fastapi",
+      "handler": "recover_password_html_content",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 101,
+          "line_end": 101,
+          "token": "/password-recovery-html-content/{email}"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/login.py",
+                "line_start": 105,
+                "line_end": 105,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "get_current_active_superuser",
+            "set_on": "route",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/login.py",
+                "line_start": 102,
+                "line_end": 102,
+                "token": "get_current_active_superuser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/password-recovery/{email}",
+      "raw": "/password-recovery/{email}",
+      "framework": "fastapi",
+      "handler": "recover_password",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 53,
+          "line_end": 53,
+          "token": "/password-recovery/{email}"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "none",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/login.py",
+                "line_start": 54,
+                "line_end": 54,
+                "token": "SessionDep"
+              }
+            ]
+          }
+        ]
+      },
+      "open_mark": {
+        "decorator": "no login dependency",
+        "on": "route",
+        "guards_beside": [],
+        "evidence": [
+          {
+            "file": "backend/app/api/routes/login.py",
+            "line_start": 53,
+            "line_end": 53,
+            "token": "/password-recovery/{email}"
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/private/users",
+      "raw": "/users/",
+      "framework": "fastapi",
+      "handler": "create_user",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/private.py",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "/users/"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 14,
+          "line_end": 14,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "none",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/private.py",
+                "line_start": 24,
+                "line_end": 24,
+                "token": "SessionDep"
+              }
+            ]
+          }
+        ]
+      },
+      "open_mark": {
+        "decorator": "no login dependency",
+        "on": "route",
+        "guards_beside": [],
+        "evidence": [
+          {
+            "file": "backend/app/api/routes/private.py",
+            "line_start": 23,
+            "line_end": 23,
+            "token": "/users/"
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/reset-password",
+      "raw": "/reset-password/",
+      "framework": "fastapi",
+      "handler": "reset_password",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 77,
+          "line_end": 77,
+          "token": "/reset-password/"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "none",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/login.py",
+                "line_start": 78,
+                "line_end": 78,
+                "token": "SessionDep"
+              }
+            ]
+          }
+        ]
+      },
+      "open_mark": {
+        "decorator": "no login dependency",
+        "on": "route",
+        "guards_beside": [],
+        "evidence": [
+          {
+            "file": "backend/app/api/routes/login.py",
+            "line_start": 77,
+            "line_end": 77,
+            "token": "/reset-password/"
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/api/v1/users",
+      "raw": "/",
+      "framework": "fastapi",
+      "handler": "read_users",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "/"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 37,
+                "line_end": 37,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "get_current_active_superuser",
+            "set_on": "route",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 34,
+                "line_end": 34,
+                "token": "get_current_active_superuser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/users",
+      "raw": "/",
+      "framework": "fastapi",
+      "handler": "create_user",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 55,
+          "line_end": 55,
+          "token": "/"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 57,
+                "line_end": 57,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "get_current_active_superuser",
+            "set_on": "route",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 55,
+                "line_end": 55,
+                "token": "get_current_active_superuser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "DELETE",
+      "path": "/api/v1/users/me",
+      "raw": "/me",
+      "framework": "fastapi",
+      "handler": "delete_user_me",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 132,
+          "line_end": 132,
+          "token": "/me"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 133,
+                "line_end": 133,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 133,
+                "line_end": 133,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "raw": "/me",
+      "framework": "fastapi",
+      "handler": "read_user_me",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 124,
+          "line_end": 124,
+          "token": "/me"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 125,
+                "line_end": 125,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "PATCH",
+      "path": "/api/v1/users/me",
+      "raw": "/me",
+      "framework": "fastapi",
+      "handler": "update_user_me",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 81,
+          "line_end": 81,
+          "token": "/me"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 83,
+                "line_end": 83,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 83,
+                "line_end": 83,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "PATCH",
+      "path": "/api/v1/users/me/password",
+      "raw": "/me/password",
+      "framework": "fastapi",
+      "handler": "update_password_me",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 103,
+          "line_end": 103,
+          "token": "/me/password"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 105,
+                "line_end": 105,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 105,
+                "line_end": 105,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/users/signup",
+      "raw": "/signup",
+      "framework": "fastapi",
+      "handler": "register_user",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 146,
+          "line_end": 146,
+          "token": "/signup"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "none",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 147,
+                "line_end": 147,
+                "token": "SessionDep"
+              }
+            ]
+          }
+        ]
+      },
+      "open_mark": {
+        "decorator": "no login dependency",
+        "on": "route",
+        "guards_beside": [],
+        "evidence": [
+          {
+            "file": "backend/app/api/routes/users.py",
+            "line_start": 146,
+            "line_end": 146,
+            "token": "/signup"
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "DELETE",
+      "path": "/api/v1/users/{user_id}",
+      "raw": "/{user_id}",
+      "framework": "fastapi",
+      "handler": "delete_user",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 214,
+          "line_end": 214,
+          "token": "/{user_id}"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 216,
+                "line_end": 216,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 216,
+                "line_end": 216,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          },
+          {
+            "name": "get_current_active_superuser",
+            "set_on": "route",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 214,
+                "line_end": 214,
+                "token": "get_current_active_superuser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/api/v1/users/{user_id}",
+      "raw": "/{user_id}",
+      "framework": "fastapi",
+      "handler": "read_user_by_id",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 162,
+          "line_end": 162,
+          "token": "/{user_id}"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 164,
+                "line_end": 164,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "CurrentUser",
+            "set_on": "parameter",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 164,
+                "line_end": 164,
+                "token": "CurrentUser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "PATCH",
+      "path": "/api/v1/users/{user_id}",
+      "raw": "/{user_id}",
+      "framework": "fastapi",
+      "handler": "update_user",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 183,
+          "line_end": 183,
+          "token": "/{user_id}"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "SessionDep",
+            "set_on": "parameter",
+            "login": false,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 189,
+                "line_end": 189,
+                "token": "SessionDep"
+              }
+            ]
+          },
+          {
+            "name": "get_current_active_superuser",
+            "set_on": "route",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/users.py",
+                "line_start": 184,
+                "line_end": 184,
+                "token": "get_current_active_superuser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/api/v1/utils/health-check",
+      "raw": "/health-check/",
+      "framework": "fastapi",
+      "handler": "health_check",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/utils.py",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "/health-check/"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "none",
+        "dependencies": []
+      },
+      "open_mark": {
+        "decorator": "no login dependency",
+        "on": "route",
+        "guards_beside": [],
+        "evidence": [
+          {
+            "file": "backend/app/api/routes/utils.py",
+            "line_start": 29,
+            "line_end": 29,
+            "token": "/health-check/"
+          }
+        ]
+      }
+    },
+    {
+      "service": "app",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/api/v1/utils/test-email",
+      "raw": "/test-email/",
+      "framework": "fastapi",
+      "handler": "test_email",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/utils.py",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "/test-email/"
+        },
+        {
+          "file": "backend/app/main.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "include_router"
+        },
+        {
+          "file": "backend/app/api/main.py",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "include_router"
+        }
+      ],
+      "login": {
+        "status": "dependency",
+        "dependencies": [
+          {
+            "name": "get_current_active_superuser",
+            "set_on": "route",
+            "login": true,
+            "evidence": [
+              {
+                "file": "backend/app/api/routes/utils.py",
+                "line_start": 13,
+                "line_end": 13,
+                "token": "get_current_active_superuser"
+              },
+              {
+                "file": "backend/app/api/deps.py",
+                "line_start": 16,
+                "line_end": 16,
+                "token": "OAuth2PasswordBearer"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "server_actions": [],
+  "public_api": [],
+  "coverage": {
+    "files_seen": 247,
+    "files_parsed": {
+      "python": 28,
+      "typescript": 96
+    },
+    "files_with_syntax_errors": [],
+    "files_skipped": {
+      "tests": 27,
+      "type declarations": 1
+    },
+    "unknowns": []
+  }
+}

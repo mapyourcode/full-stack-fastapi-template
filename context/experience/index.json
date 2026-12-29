@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "layer": "experience",
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "high",
+  "sources": [
+    "frontend/src/routeTree.gen.ts"
+  ],
+  "units": [
+    {
+      "name": "fastapi-full-stack-template",
+      "path": ".",
+      "aliases": []
+    },
+    {
+      "name": "app",
+      "path": "backend",
+      "aliases": [
+        "backend"
+      ]
+    },
+    {
+      "name": "frontend",
+      "path": "frontend",
+      "aliases": []
+    },
+    {
+      "name": "emails",
+      "path": "packages/react-email",
+      "aliases": [
+        "react-email"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "route": "/",
+      "kind": "spa-route",
+      "framework": "tanstack-router",
+      "file": "frontend/src/routeTree.gen.ts",
+      "detail": "route LayoutIndexRoute",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 68,
+          "line_end": 68,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "route": "/admin",
+      "kind": "spa-route",
+      "framework": "tanstack-router",
+      "file": "frontend/src/routeTree.gen.ts",
+      "detail": "route LayoutAdminRoute",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 73,
+          "line_end": 73,
+          "token": "/admin"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "route": "/items",
+      "kind": "spa-route",
+      "framework": "tanstack-router",
+      "file": "frontend/src/routeTree.gen.ts",
+      "detail": "route LayoutItemsRoute",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 74,
+          "line_end": 74,
+          "token": "/items"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "route": "/login",
+      "kind": "spa-route",
+      "framework": "tanstack-router",
+      "file": "frontend/src/routeTree.gen.ts",
+      "detail": "route LoginRoute",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 69,
+          "line_end": 69,
+          "token": "/login"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "route": "/recover-password",
+      "kind": "spa-route",
+      "framework": "tanstack-router",
+      "file": "frontend/src/routeTree.gen.ts",
+      "detail": "route RecoverPasswordRoute",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 70,
+          "line_end": 70,
+          "token": "/recover-password"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "route": "/reset-password",
+      "kind": "spa-route",
+      "framework": "tanstack-router",
+      "file": "frontend/src/routeTree.gen.ts",
+      "detail": "route ResetPasswordRoute",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 71,
+          "line_end": 71,
+          "token": "/reset-password"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "route": "/settings",
+      "kind": "spa-route",
+      "framework": "tanstack-router",
+      "file": "frontend/src/routeTree.gen.ts",
+      "detail": "route LayoutSettingsRoute",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 75,
+          "line_end": 75,
+          "token": "/settings"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "route": "/signup",
+      "kind": "spa-route",
+      "framework": "tanstack-router",
+      "file": "frontend/src/routeTree.gen.ts",
+      "detail": "route SignupRoute",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 72,
+          "line_end": 72,
+          "token": "/signup"
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "ThemeProvider",
+      "folder": "frontend/src/components",
+      "evidence": [
+        {
+          "file": "frontend/src/components/theme-provider.tsx",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "ThemeProvider"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "UserActionsMenu",
+      "folder": "frontend/src/components/Admin",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/UserActionsMenu.tsx",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "UserActionsMenu"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "AuthLayout",
+      "folder": "frontend/src/components/Common",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Common/AuthLayout.tsx",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "AuthLayout"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "DataTable",
+      "folder": "frontend/src/components/Common",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Common/DataTable.tsx",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "DataTable"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "Footer",
+      "folder": "frontend/src/components/Common",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Common/Footer.tsx",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "Footer"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "Logo",
+      "folder": "frontend/src/components/Common",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Common/Logo.tsx",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Logo"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "SidebarAppearance",
+      "folder": "frontend/src/components/Common",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Common/Appearance.tsx",
+          "line_start": 25,
+          "line_end": 25,
+          "token": "SidebarAppearance"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "ItemActionsMenu",
+      "folder": "frontend/src/components/Items",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Items/ItemActionsMenu.tsx",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "ItemActionsMenu"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "AppSidebar",
+      "folder": "frontend/src/components/Sidebar",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Sidebar/AppSidebar.tsx",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "AppSidebar"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "Main",
+      "folder": "frontend/src/components/Sidebar",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Sidebar/Main.tsx",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "Main"
+        }
+      ]
+    },
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "name": "User",
+      "folder": "frontend/src/components/Sidebar",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Sidebar/User.tsx",
+          "line_start": 43,
+          "line_end": 43,
+          "token": "User"
+        }
+      ]
+    },
+    {
+      "unit": "emails",
+      "unit_path": "packages/react-email",
+      "name": "Callout",
+      "folder": "packages/react-email/ui",
+      "evidence": [
+        {
+          "file": "packages/react-email/ui/Callout.tsx",
+          "line_start": 5,
+          "line_end": 5,
+          "token": "Callout"
+        }
+      ]
+    },
+    {
+      "unit": "emails",
+      "unit_path": "packages/react-email",
+      "name": "Heading",
+      "folder": "packages/react-email/ui",
+      "evidence": [
+        {
+          "file": "packages/react-email/ui/Heading.tsx",
+          "line_start": 5,
+          "line_end": 5,
+          "token": "Heading"
+        }
+      ]
+    },
+    {
+      "unit": "emails",
+      "unit_path": "packages/react-email",
+      "name": "Layout",
+      "folder": "packages/react-email/ui",
+      "evidence": [
+        {
+          "file": "packages/react-email/ui/Layout.tsx",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "Layout"
+        }
+      ]
+    },
+    {
+      "unit": "emails",
+      "unit_path": "packages/react-email",
+      "name": "Link",
+      "folder": "packages/react-email/ui",
+      "evidence": [
+        {
+          "file": "packages/react-email/ui/Link.tsx",
+          "line_start": 5,
+          "line_end": 5,
+          "token": "Link"
+        }
+      ]
+    },
+    {
+      "unit": "emails",
+      "unit_path": "packages/react-email",
+      "name": "LinkButton",
+      "folder": "packages/react-email/ui",
+      "evidence": [
+        {
+          "file": "packages/react-email/ui/Button.tsx",
+          "line_start": 5,
+          "line_end": 5,
+          "token": "LinkButton"
+        }
+      ]
+    }
+  ],
+  "api_calls": [],
+  "api_bases": [],
+  "coverage": {
+    "files_seen": 247,
+    "files_read": {
+      "SPA router": 17,
+      "TanStack Router route tree": 1
+    },
+    "screens_by_kind": {
+      "spa-route": 8
+    },
+    "notes": [],
+    "unknowns": []
+  }
+}

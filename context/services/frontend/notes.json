@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "unit": "frontend",
+  "path": "frontend",
+  "language": "TypeScript",
+  "frameworks": [],
+  "kind": "package",
+  "evidence": [
+    {
+      "file": "frontend/package.json",
+      "line_start": 2,
+      "line_end": 2,
+      "token": "\"frontend\""
+    }
+  ],
+  "endpoints": [],
+  "screens": [
+    {
+      "route": "/",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 68,
+          "line_end": 68,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "route": "/admin",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 73,
+          "line_end": 73,
+          "token": "/admin"
+        }
+      ]
+    },
+    {
+      "route": "/items",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 74,
+          "line_end": 74,
+          "token": "/items"
+        }
+      ]
+    },
+    {
+      "route": "/login",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 69,
+          "line_end": 69,
+          "token": "/login"
+        }
+      ]
+    },
+    {
+      "route": "/recover-password",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 70,
+          "line_end": 70,
+          "token": "/recover-password"
+        }
+      ]
+    },
+    {
+      "route": "/reset-password",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 71,
+          "line_end": 71,
+          "token": "/reset-password"
+        }
+      ]
+    },
+    {
+      "route": "/settings",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 75,
+          "line_end": 75,
+          "token": "/settings"
+        }
+      ]
+    },
+    {
+      "route": "/signup",
+      "kind": "spa-route",
+      "evidence": [
+        {
+          "file": "frontend/src/routeTree.gen.ts",
+          "line_start": 72,
+          "line_end": 72,
+          "token": "/signup"
+        }
+      ]
+    }
+  ],
+  "calls_out": [],
+  "called_by": [],
+  "systems": [],
+  "events": [],
+  "depends_on": [],
+  "uses_data": [],
+  "data_stores": [],
+  "deploy": [
+    {
+      "kind": "container-image",
+      "name": "frontend/Dockerfile.playwright",
+      "evidence": [
+        {
+          "file": "frontend/Dockerfile.playwright",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "FROM"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "category": "test",
+      "command": "bunx playwright test",
+      "where": "npm script `test` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "\"test\""
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "bunx playwright test --ui",
+      "where": "npm script `test:ui` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "\"test:ui\""
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "docker build -f frontend/Dockerfile.playwright frontend",
+      "where": "container image frontend/Dockerfile.playwright",
+      "evidence": [
+        {
+          "file": "frontend/Dockerfile.playwright",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "tsc -p tsconfig.build.json && vite build",
+      "where": "npm script `build` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "\"build\""
+        }
+      ]
+    },
+    {
+      "category": "lint",
+      "command": "biome check --write --unsafe --no-errors-on-unmatched --files-ignore-unknown=true ./",
+      "where": "npm script `lint` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "\"lint\""
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "vite",
+      "where": "npm script `dev` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "\"dev\""
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "vite preview",
+      "where": "npm script `preview` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "\"preview\""
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "openapi-ts",
+      "where": "npm script `generate-client` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "\"generate-client\""
+        }
+      ]
+    }
+  ],
+  "commands_total": 8,
+  "get_started": [],
+  "ci_settings": [],
+  "settings": [
+    "CI",
+    "PATH",
+    "PLAYWRIGHT_BASE_URL"
+  ],
+  "rules": [
+    {
+      "kind": "allowed-values",
+      "subject": "ArrayStyle",
+      "rule": "one of form, spaceDelimited, pipeDelimited",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "ArrayStyle"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "subject": "HttpMethod",
+      "rule": "one of connect, delete, get, head, options, patch, post, put, trace",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/types.gen.ts",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "HttpMethod"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "subject": "MatrixStyle",
+      "rule": "one of label, matrix, simple",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "MatrixStyle"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "subject": "ObjectStyle",
+      "rule": "one of form, deepObject",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "ObjectStyle"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "subject": "Slot",
+      "rule": "one of body, headers, path, query",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/params.gen.ts",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "Slot"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "email",
+      "rule": "email address; required",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 36,
+          "line_end": 36,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "full_name",
+      "rule": "text; optional",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "password",
+      "rule": "text; at least 8 characters; required",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "confirm_password",
+      "rule": "text; at least 1 characters; required",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 42,
+          "line_end": 42,
+          "token": "confirm_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "is_superuser",
+      "rule": "true/false; required",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "is_superuser"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "is_active",
+      "rule": "true/false; required",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "is_active"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "email",
+      "rule": "email address; required",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 36,
+          "line_end": 36,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "full_name",
+      "rule": "text; optional",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "password",
+      "rule": "text; at least 8 characters; optional",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "confirm_password",
+      "rule": "text; optional",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 43,
+          "line_end": 43,
+          "token": "confirm_password"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "ArrayStyle",
+      "description": "",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "ArrayStyle"
+        }
+      ]
+    },
+    {
+      "term": "HttpMethod",
+      "description": "",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/types.gen.ts",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "HttpMethod"
+        }
+      ]
+    },
+    {
+      "term": "MatrixStyle",
+      "description": "",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "MatrixStyle"
+        }
+      ]
+    },
+    {
+      "term": "ObjectStyle",
+      "description": "",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "ObjectStyle"
+        }
+      ]
+    },
+    {
+      "term": "Slot",
+      "description": "",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/params.gen.ts",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "Slot"
+        }
+      ]
+    }
+  ],
+  "test_frameworks": [
+    {
+      "tool": "Playwright",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 53,
+          "line_end": 53,
+          "token": "@playwright/test"
+        }
+      ]
+    }
+  ],
+  "test_folders": [
+    "frontend/tests"
+  ],
+  "conventions": [
+    {
+      "tool": "Biome",
+      "file": "frontend/biome.json",
+      "evidence": [
+        {
+          "file": "frontend/biome.json",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "{"
+        }
+      ]
+    },
+    {
+      "tool": "TypeScript compiler settings",
+      "file": "frontend/tsconfig.json",
+      "evidence": [
+        {
+          "file": "frontend/tsconfig.json",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "{"
+        }
+      ]
+    },
+    {
+      "tool": "pre-commit hooks",
+      "file": ".pre-commit-config.yaml",
+      "evidence": [
+        {
+          "file": ".pre-commit-config.yaml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "#"
+        }
+      ]
+    }
+  ],
+  "not_determined": [],
+  "slug": "frontend"
+}

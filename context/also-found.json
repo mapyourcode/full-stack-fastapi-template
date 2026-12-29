@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "items": [
+    {
+      "kind": "outside-system",
+      "name": "http://localhost:8025",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "frontend/.env",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "http://localhost:8025"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "source": "independent-review",
+  "items": [
+    {
+      "kind": "outside-services",
+      "about": "also-found.md:16",
+      "choice": "confirm-service",
+      "note": "The code names this service here. It does not show whether production uses it.",
+      "evidence": [
+        {
+          "file": "frontend/.env",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "MAILPIT_HOST"
+        }
+      ],
+      "about_file": "also-found.md"
+    },
+    {
+      "kind": "outside-services",
+      "about": "also-found.md:16",
+      "choice": "confirm-service",
+      "note": "The code names this service here. It does not show whether production uses it.",
+      "evidence": [
+        {
+          "file": "frontend/.env",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "MAILPIT_HOST"
+        }
+      ],
+      "about_file": "also-found.md"
+    }
+  ],
+  "summary": {
+    "items": 2,
+    "by_kind": {
+      "outside-services": 2
+    }
+  }
+}

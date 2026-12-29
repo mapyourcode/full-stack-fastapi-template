@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "summary": {
+    "verdict": "none-found",
+    "files_read": 152,
+    "not_read": {},
+    "calls": 0,
+    "outside_app_calls": 0,
+    "providers": [],
+    "prompt_sites": 0,
+    "guardrails": 0,
+    "guardrail_kinds": {},
+    "endpoints_reaching_calls": 0,
+    "calls_not_reached": 0,
+    "personal_data_traced": 0,
+    "to_confirm": 0
+  },
+  "line": "No AI model calls found in the 152 Python and JS/TS files the reader looks in.",
+  "providers": [],
+  "calls": [],
+  "prompt_sites": [],
+  "guardrails": [],
+  "personal_data": [],
+  "to_confirm": []
+}
