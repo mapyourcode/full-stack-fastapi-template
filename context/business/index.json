@@ -1,0 +1,1187 @@
+{
+  "schema_version": 1,
+  "layer": "business",
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "medium",
+  "sources": [
+    "backend/app/core/config.py",
+    "backend/app/models.py",
+    "frontend/src/client/core/params.gen.ts",
+    "frontend/src/client/core/pathSerializer.gen.ts",
+    "frontend/src/client/core/types.gen.ts",
+    "frontend/src/components/Admin/AddUser.tsx",
+    "frontend/src/components/Admin/EditUser.tsx",
+    "frontend/src/components/Items/AddItem.tsx",
+    "frontend/src/components/Items/EditItem.tsx",
+    "frontend/src/components/UserSettings/ChangePassword.tsx",
+    "frontend/src/components/UserSettings/UserInformation.tsx",
+    "frontend/src/routes/login.tsx",
+    "frontend/src/routes/recover-password.tsx",
+    "frontend/src/routes/reset-password.tsx",
+    "frontend/src/routes/signup.tsx"
+  ],
+  "rules": [
+    {
+      "kind": "guard",
+      "owner": "Settings",
+      "subject": "_set_default_emails_from",
+      "rule": "checked by _set_default_emails_from()",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/core/config.py",
+          "line_start": 51,
+          "line_end": 55,
+          "token": "model_validator"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "kind": "guard",
+      "owner": "Settings",
+      "subject": "_enforce_non_default_secrets",
+      "rule": "checked by _enforce_non_default_secrets()",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/core/config.py",
+          "line_start": 79,
+          "line_end": 88,
+          "token": "model_validator"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "email",
+      "rule": "email address; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 36,
+          "line_end": 36,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "full_name",
+      "rule": "text; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "password",
+      "rule": "text; at least 8 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "confirm_password",
+      "rule": "text; at least 1 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 42,
+          "line_end": 42,
+          "token": "confirm_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "is_superuser",
+      "rule": "true/false; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "is_superuser"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "is_active",
+      "rule": "true/false; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/AddUser.tsx",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "is_active"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "email",
+      "rule": "email address; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 36,
+          "line_end": 36,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "full_name",
+      "rule": "text; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "password",
+      "rule": "text; at least 8 characters; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "confirm_password",
+      "rule": "text; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 43,
+          "line_end": 43,
+          "token": "confirm_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "is_superuser",
+      "rule": "true/false; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 44,
+          "line_end": 44,
+          "token": "is_superuser"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "is_active",
+      "rule": "true/false; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Admin/EditUser.tsx",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "is_active"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "title",
+      "rule": "text; at least 1 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Items/AddItem.tsx",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "title"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "description",
+      "rule": "text; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Items/AddItem.tsx",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "description"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "title",
+      "rule": "text; at least 1 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Items/EditItem.tsx",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "title"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "description",
+      "rule": "text; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/Items/EditItem.tsx",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "description"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "current_password",
+      "rule": "text; at least 8 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/UserSettings/ChangePassword.tsx",
+          "line_start": 22,
+          "line_end": 22,
+          "token": "current_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "new_password",
+      "rule": "text; at least 8 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/UserSettings/ChangePassword.tsx",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "new_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "confirm_password",
+      "rule": "text; at least 1 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/UserSettings/ChangePassword.tsx",
+          "line_start": 30,
+          "line_end": 30,
+          "token": "confirm_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "full_name",
+      "rule": "text; at most 30 characters; optional",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/UserSettings/UserInformation.tsx",
+          "line_start": 25,
+          "line_end": 25,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "email",
+      "rule": "email address; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/components/UserSettings/UserInformation.tsx",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "username",
+      "rule": "email address; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/login.tsx",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "username"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "password",
+      "rule": "text; at least 8 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/login.tsx",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "email",
+      "rule": "email address; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/recover-password.tsx",
+          "line_start": 28,
+          "line_end": 28,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "new_password",
+      "rule": "text; at least 8 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/reset-password.tsx",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "new_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "confirm_password",
+      "rule": "text; at least 1 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/reset-password.tsx",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "confirm_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "email",
+      "rule": "email address; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/signup.tsx",
+          "line_start": 25,
+          "line_end": 25,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "full_name",
+      "rule": "text; at least 1 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/signup.tsx",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "password",
+      "rule": "text; at least 8 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/signup.tsx",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "formSchema",
+      "subject": "confirm_password",
+      "rule": "text; at least 1 characters; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/signup.tsx",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "confirm_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "ItemBase",
+      "subject": "title",
+      "rule": "1 to 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 71,
+          "line_end": 71,
+          "token": "title"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "ItemBase",
+      "subject": "description",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 72,
+          "line_end": 72,
+          "token": "description"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "ItemUpdate",
+      "subject": "title",
+      "rule": "1 to 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 82,
+          "line_end": 82,
+          "token": "title"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "ItemUpdate",
+      "subject": "description",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 83,
+          "line_end": 83,
+          "token": "description"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "NewPassword",
+      "subject": "new_password",
+      "rule": "8 to 128 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 126,
+          "line_end": 126,
+          "token": "new_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "searchSchema",
+      "subject": "token",
+      "rule": "text; required",
+      "source": "zod",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/routes/reset-password.tsx",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "token"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Settings",
+      "subject": "DATABASE_URL",
+      "rule": "checked by _use_psycopg_driver()",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/core/config.py",
+          "line_start": 33,
+          "line_end": 40,
+          "token": "field_validator"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "kind": "field",
+      "owner": "UpdatePassword",
+      "subject": "current_password",
+      "rule": "8 to 128 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "current_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UpdatePassword",
+      "subject": "new_password",
+      "rule": "8 to 128 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 47,
+          "line_end": 47,
+          "token": "new_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserBase",
+      "subject": "email",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 14,
+          "line_end": 14,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserBase",
+      "subject": "full_name",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserCreate",
+      "subject": "password",
+      "rule": "8 to 128 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 22,
+          "line_end": 22,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserRegister",
+      "subject": "email",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserRegister",
+      "subject": "password",
+      "rule": "8 to 128 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserRegister",
+      "subject": "full_name",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 28,
+          "line_end": 28,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserUpdate",
+      "subject": "email",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserUpdate",
+      "subject": "full_name",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 36,
+          "line_end": 36,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserUpdate",
+      "subject": "password",
+      "rule": "8 to 128 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserUpdateMe",
+      "subject": "full_name",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 41,
+          "line_end": 41,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "UserUpdateMe",
+      "subject": "email",
+      "rule": "at most 255 characters",
+      "source": "pydantic",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 42,
+          "line_end": 42,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "owner": "ArrayStyle",
+      "subject": "ArrayStyle",
+      "rule": "one of form, spaceDelimited, pipeDelimited",
+      "source": "union",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "ArrayStyle"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "owner": "HttpMethod",
+      "subject": "HttpMethod",
+      "rule": "one of connect, delete, get, head, options, patch, post, put, trace",
+      "source": "union",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/types.gen.ts",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "HttpMethod"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "owner": "MatrixStyle",
+      "subject": "MatrixStyle",
+      "rule": "one of label, matrix, simple",
+      "source": "union",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "MatrixStyle"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "owner": "ObjectStyle",
+      "subject": "ObjectStyle",
+      "rule": "one of form, deepObject",
+      "source": "union",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "ObjectStyle"
+        }
+      ]
+    },
+    {
+      "kind": "allowed-values",
+      "owner": "Slot",
+      "subject": "Slot",
+      "rule": "one of body, headers, path, query",
+      "source": "union",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/params.gen.ts",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "Slot"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "ArrayStyle",
+      "kinds": [
+        "enum"
+      ],
+      "description": "",
+      "values": [
+        "form",
+        "spaceDelimited",
+        "pipeDelimited"
+      ],
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "ArrayStyle"
+        }
+      ]
+    },
+    {
+      "term": "HttpMethod",
+      "kinds": [
+        "enum"
+      ],
+      "description": "",
+      "values": [
+        "connect",
+        "delete",
+        "get",
+        "head",
+        "options",
+        "patch",
+        "post",
+        "put",
+        "trace"
+      ],
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/types.gen.ts",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "HttpMethod"
+        }
+      ]
+    },
+    {
+      "term": "Item",
+      "kinds": [
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ]
+    },
+    {
+      "term": "MatrixStyle",
+      "kinds": [
+        "enum"
+      ],
+      "description": "",
+      "values": [
+        "label",
+        "matrix",
+        "simple"
+      ],
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "MatrixStyle"
+        }
+      ]
+    },
+    {
+      "term": "ObjectStyle",
+      "kinds": [
+        "enum"
+      ],
+      "description": "",
+      "values": [
+        "form",
+        "deepObject"
+      ],
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/pathSerializer.gen.ts",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "ObjectStyle"
+        }
+      ]
+    },
+    {
+      "term": "Slot",
+      "kinds": [
+        "enum"
+      ],
+      "description": "",
+      "values": [
+        "body",
+        "headers",
+        "path",
+        "query"
+      ],
+      "evidence": [
+        {
+          "file": "frontend/src/client/core/params.gen.ts",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "Slot"
+        }
+      ]
+    },
+    {
+      "term": "User",
+      "kinds": [
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 51,
+          "line_end": 51,
+          "token": "User"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "path": "CONTRIBUTING.md",
+      "title": "Contributing",
+      "kind": "document",
+      "status": "",
+      "evidence": [
+        {
+          "file": "CONTRIBUTING.md",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "#"
+        }
+      ]
+    },
+    {
+      "path": "README.md",
+      "title": "Full Stack FastAPI Template",
+      "kind": "document",
+      "status": "",
+      "evidence": [
+        {
+          "file": "README.md",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "#"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "files_seen": 247,
+    "files_with_rules": {
+      "python": 2,
+      "typescript": 14
+    },
+    "rules_by_kind": {
+      "allowed-values": 5,
+      "field": 50,
+      "guard": 2
+    },
+    "rules_by_source": {
+      "pydantic": 21,
+      "union": 5,
+      "zod": 31
+    },
+    "unknowns": []
+  }
+}

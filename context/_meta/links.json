@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "links": [
+    {
+      "from": {
+        "kind": "unit",
+        "name": "fastapi-full-stack-template",
+        "path": "."
+      },
+      "to": {
+        "kind": "deploy",
+        "name": "compose.override.yml#playwright",
+        "path": "compose-service"
+      },
+      "relation": "runs-as",
+      "confidence": "high",
+      "via": "compose service built from its folder",
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 77,
+          "line_end": 77,
+          "token": "playwright"
+        }
+      ]
+    },
+    {
+      "from": {
+        "kind": "unit",
+        "name": "fastapi-full-stack-template",
+        "path": "."
+      },
+      "to": {
+        "kind": "deploy",
+        "name": "compose.yml#backend",
+        "path": "compose-service"
+      },
+      "relation": "runs-as",
+      "confidence": "high",
+      "via": "compose service built from its folder",
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 49,
+          "line_end": 49,
+          "token": "backend"
+        }
+      ]
+    },
+    {
+      "from": {
+        "kind": "unit",
+        "name": "app",
+        "path": "backend"
+      },
+      "to": {
+        "kind": "deploy",
+        "name": "backend/Dockerfile",
+        "path": "container-image"
+      },
+      "relation": "runs-as",
+      "confidence": "high",
+      "via": "Dockerfile in its folder",
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "from": {
+        "kind": "unit",
+        "name": "frontend",
+        "path": "frontend"
+      },
+      "to": {
+        "kind": "deploy",
+        "name": "frontend/Dockerfile.playwright",
+        "path": "container-image"
+      },
+      "relation": "runs-as",
+      "confidence": "high",
+      "via": "Dockerfile in its folder",
+      "evidence": [
+        {
+          "file": "frontend/Dockerfile.playwright",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "from": {
+        "kind": "unit",
+        "name": "app",
+        "path": "backend"
+      },
+      "to": {
+        "kind": "store",
+        "name": "sqlalchemy (backend/app)",
+        "path": "backend/app"
+      },
+      "relation": "uses-store",
+      "confidence": "high",
+      "via": "schema in its folder",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ]
+    }
+  ]
+}

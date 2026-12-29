@@ -1,0 +1,2473 @@
+{
+  "schema_version": 1,
+  "layer": "infra",
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "high",
+  "sources": [
+    ".github/workflows/bump-pre-commit-hooks.yml",
+    ".github/workflows/coverage-status.yml",
+    ".github/workflows/create-draft-release.yml",
+    ".github/workflows/deploy-docker-compose.yml",
+    ".github/workflows/deploy.yml",
+    ".github/workflows/detect-conflicts.yml",
+    ".github/workflows/guard-dependencies.yml",
+    ".github/workflows/issue-manager.yml",
+    ".github/workflows/playwright.yml",
+    ".github/workflows/pre-commit.yml",
+    ".github/workflows/prepare-release.yml",
+    ".github/workflows/test-backend.yml",
+    ".github/workflows/test-docker-compose.yml",
+    ".github/workflows/zizmor.yml",
+    "backend/Dockerfile",
+    "compose.deploy.yml",
+    "compose.override.yml",
+    "compose.yml",
+    "frontend/Dockerfile.playwright"
+  ],
+  "components": [
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/bump-pre-commit-hooks.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Bump pre-commit hooks",
+        "triggers": [
+          "schedule",
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "bump-pre-commit-hooks"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/bump-pre-commit-hooks.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/coverage-status.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Coverage status",
+        "triggers": [
+          "workflow_run"
+        ],
+        "jobs": [
+          "report"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/coverage-status.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/create-draft-release.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Create Draft Release",
+        "triggers": [
+          "pull_request"
+        ],
+        "jobs": [
+          "create-draft-release"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/create-draft-release.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/deploy-docker-compose.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Deploy with Docker Compose",
+        "triggers": [
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "deploy"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/deploy.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Deploy",
+        "triggers": [
+          "push",
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "deploy"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/detect-conflicts.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Conflict detector",
+        "triggers": [
+          "push",
+          "schedule"
+        ],
+        "jobs": [
+          "main"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/detect-conflicts.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/guard-dependencies.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Guard Dependencies",
+        "triggers": [
+          "schedule"
+        ],
+        "jobs": [
+          "check-author"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/guard-dependencies.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/issue-manager.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Issue Manager",
+        "triggers": [
+          "schedule",
+          "issues",
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "issue-manager"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/issue-manager.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/playwright.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Playwright Tests",
+        "triggers": [
+          "push",
+          "pull_request",
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "changes",
+          "test-playwright",
+          "merge-playwright-reports",
+          "alls-green-playwright"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/pre-commit.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "pre-commit",
+        "triggers": [
+          "pull_request"
+        ],
+        "jobs": [
+          "pre-commit",
+          "pre-commit-alls-green"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/prepare-release.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Prepare Release",
+        "triggers": [
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "prepare-release"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/prepare-release.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/test-backend.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Test Backend",
+        "triggers": [
+          "push",
+          "pull_request"
+        ],
+        "jobs": [
+          "test-backend"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/test-docker-compose.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Test Docker Compose",
+        "triggers": [
+          "push",
+          "pull_request"
+        ],
+        "jobs": [
+          "test-docker-compose"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/zizmor.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Zizmor",
+        "triggers": [
+          "push",
+          "pull_request",
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "zizmor"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/zizmor.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.deploy.yml#adminer",
+      "path": ".",
+      "detail": {
+        "image": "",
+        "build": "",
+        "ports": [],
+        "depends_on": [],
+        "profiles": []
+      },
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "adminer"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.deploy.yml#backend",
+      "path": ".",
+      "detail": {
+        "image": "",
+        "build": "",
+        "ports": [],
+        "depends_on": [],
+        "profiles": []
+      },
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 47,
+          "line_end": 47,
+          "token": "backend"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.deploy.yml#db",
+      "path": ".",
+      "detail": {
+        "image": "",
+        "build": "",
+        "ports": [],
+        "depends_on": [],
+        "profiles": []
+      },
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "db"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.deploy.yml#proxy",
+      "path": ".",
+      "detail": {
+        "image": "",
+        "build": "",
+        "ports": [
+          "80:80",
+          "443:443"
+        ],
+        "depends_on": [],
+        "profiles": [],
+        "volumes": [
+          "traefik-certificates"
+        ]
+      },
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "proxy"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.override.yml#mailpit",
+      "path": ".",
+      "detail": {
+        "image": "axllent/mailpit",
+        "build": "",
+        "ports": [
+          "8025:8025",
+          "1025:1025"
+        ],
+        "depends_on": [],
+        "profiles": []
+      },
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 71,
+          "line_end": 71,
+          "token": "mailpit"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.override.yml#playwright",
+      "path": ".",
+      "detail": {
+        "image": "",
+        "build": ".",
+        "ports": [
+          "9323:9323"
+        ],
+        "depends_on": [
+          "backend",
+          "mailpit"
+        ],
+        "profiles": []
+      },
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 77,
+          "line_end": 77,
+          "token": "playwright"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.yml#adminer",
+      "path": ".",
+      "detail": {
+        "image": "adminer",
+        "build": "",
+        "ports": [],
+        "depends_on": [
+          "db"
+        ],
+        "profiles": []
+      },
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "adminer"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.yml#backend",
+      "path": ".",
+      "detail": {
+        "image": "backend:latest",
+        "build": ".",
+        "ports": [],
+        "depends_on": [
+          "db"
+        ],
+        "profiles": []
+      },
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 49,
+          "line_end": 49,
+          "token": "backend"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.yml#db",
+      "path": ".",
+      "detail": {
+        "image": "postgres:18",
+        "build": "",
+        "ports": [],
+        "depends_on": [],
+        "profiles": [],
+        "volumes": [
+          "app-db-data"
+        ]
+      },
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "db"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "compose.yml#proxy",
+      "path": ".",
+      "detail": {
+        "image": "traefik:v3.7",
+        "build": "",
+        "ports": [],
+        "depends_on": [],
+        "profiles": []
+      },
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "proxy"
+        }
+      ]
+    },
+    {
+      "kind": "container-image",
+      "name": "backend/Dockerfile",
+      "path": "backend",
+      "detail": {
+        "base_image": "python:3.14",
+        "stages": 2,
+        "ports": []
+      },
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "kind": "container-image",
+      "name": "frontend/Dockerfile.playwright",
+      "path": "frontend",
+      "detail": {
+        "base_image": "mcr.microsoft.com/playwright:v1.65.1-noble",
+        "stages": 1,
+        "ports": []
+      },
+      "evidence": [
+        {
+          "file": "frontend/Dockerfile.playwright",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "FROM"
+        }
+      ]
+    }
+  ],
+  "environments": [
+    {
+      "name": "deploy",
+      "sources": [
+        "compose file"
+      ],
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "services:"
+        }
+      ]
+    }
+  ],
+  "runbook": [
+    {
+      "category": "install",
+      "command": "bun ci",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Install frontend dependencies\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bun ci",
+      "where": "CI job `merge-playwright-reports` in .github/workflows/playwright.yml, step \"Install dependencies\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 108,
+          "line_end": 108,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "uv sync --all-packages",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Install backend dependencies\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 57,
+          "line_end": 57,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bun ci",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Install frontend dependencies\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 59,
+          "line_end": 59,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bun ci",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml, in frontend",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 74,
+          "line_end": 74,
+          "token": "run"
+        }
+      ],
+      "folder": "frontend"
+    },
+    {
+      "category": "install",
+      "command": "bun install",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "bun"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "uv run prek install -f",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 119,
+          "line_end": 119,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "docker compose -f compose.yml -f compose.deploy.yml build",
+      "where": "CI job `deploy` in .github/workflows/deploy-docker-compose.yml, step \"Build\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "bun run --filter frontend build",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Build frontend\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "run"
+        }
+      ],
+      "folder": "frontend"
+    },
+    {
+      "category": "build",
+      "command": "docker compose build",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "docker compose build",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 77,
+          "line_end": 77,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "docker build -f backend/Dockerfile backend",
+      "where": "container image backend/Dockerfile",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "docker build -f frontend/Dockerfile.playwright frontend",
+      "where": "container image frontend/Dockerfile.playwright",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "frontend/Dockerfile.playwright",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "bun run build",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 50,
+          "line_end": 50,
+          "token": "bun"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "tsc -p tsconfig.build.json && vite build",
+      "where": "npm script `build` in frontend/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "\"build\""
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "email build",
+      "where": "npm script `build` in packages/react-email/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "\"build\""
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "bunx playwright merge-reports --reporter html ./all-blob-reports",
+      "where": "CI job `merge-playwright-reports` in .github/workflows/playwright.yml, step \"Merge into HTML Report\", in frontend",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 116,
+          "line_end": 116,
+          "token": "run"
+        }
+      ],
+      "folder": "frontend"
+    },
+    {
+      "category": "test",
+      "command": "curl http://localhost:8000/api/v1/utils/health-check",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml, step \"Test backend is up\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "curl http://localhost:8000",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml, step \"Test frontend is up\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 28,
+          "line_end": 28,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "docker compose run --rm playwright bunx playwright test --fail-on-flaky-tests --trace=retain-on-failure --shard=${{ matrix.shardIndex }}/${{ matrix.shardTotal }}",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml, step \"Run Playwright tests\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 81,
+          "line_end": 81,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "bunx playwright test --ui",
+      "where": "npm script `test:ui` in frontend/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "\"test:ui\""
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "bun run --filter frontend test:ui",
+      "where": "npm script `test:ui` in package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "\"test:ui\""
+        }
+      ],
+      "folder": "frontend"
+    },
+    {
+      "category": "test",
+      "command": "bunx playwright test",
+      "where": "npm script `test` in frontend/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "\"test\""
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "bun run --filter frontend test",
+      "where": "npm script `test` in package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "\"test\""
+        }
+      ],
+      "folder": "frontend"
+    },
+    {
+      "category": "lint",
+      "command": "total=$(uv run coverage report --format=total --precision=2 --fail-under=0)",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml, step \"Generate coverage summary\", in backend",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 43,
+          "line_end": 43,
+          "token": "run"
+        }
+      ],
+      "folder": "backend"
+    },
+    {
+      "category": "lint",
+      "command": "biome check --write --unsafe --no-errors-on-unmatched --files-ignore-unknown=true ./",
+      "where": "npm script `lint` in frontend/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "\"lint\""
+        }
+      ]
+    },
+    {
+      "category": "lint",
+      "command": "bun run --filter frontend lint",
+      "where": "npm script `lint` in package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "\"lint\""
+        }
+      ],
+      "folder": "frontend"
+    },
+    {
+      "category": "lint",
+      "command": "biome check --write --unsafe --no-errors-on-unmatched --files-ignore-unknown=true ./",
+      "where": "npm script `lint` in packages/react-email/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "\"lint\""
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "uv run prek update --freeze --cooldown-days 7",
+      "where": "CI job `bump-pre-commit-hooks` in .github/workflows/bump-pre-commit-hooks.yml, step \"Bump pre-commit hooks\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/bump-pre-commit-hooks.yml",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose -f compose.yml -f compose.deploy.yml up -d",
+      "where": "CI job `deploy` in .github/workflows/deploy-docker-compose.yml, step \"Start application\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 41,
+          "line_end": 41,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "uv run bash scripts/prestart.sh",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Prepare database\", in backend",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 42,
+          "line_end": 42,
+          "token": "run"
+        }
+      ],
+      "folder": "backend"
+    },
+    {
+      "category": "run",
+      "command": "uv run prek run --from-ref origin/${GITHUB_BASE_REF} --to-ref HEAD --show-diff-on-failure",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Run prek - pre-commit\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 62,
+          "line_end": 62,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose up -d --wait db mailpit",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "uv run coverage report --fail-under=90",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml, step \"Coverage report\", in backend",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 68,
+          "line_end": 68,
+          "token": "run"
+        }
+      ],
+      "folder": "backend"
+    },
+    {
+      "category": "run",
+      "command": "uv run bash scripts/prestart.sh",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml, step \"Migrate DB\", in backend",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "run"
+        }
+      ],
+      "folder": "backend"
+    },
+    {
+      "category": "run",
+      "command": "uv run bash scripts/tests-start.sh \"Coverage for ${{ github.sha }}\"",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml, step \"Run tests\", in backend",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "run"
+        }
+      ],
+      "folder": "backend"
+    },
+    {
+      "category": "run",
+      "command": "docker compose run --rm backend bash scripts/prestart.sh",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose up -d --wait backend adminer",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 24,
+          "line_end": 24,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose run --rm backend bash scripts/prestart.sh",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 79,
+          "line_end": 79,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose -f compose.deploy.yml up",
+      "where": "compose file compose.deploy.yml",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "proxy"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose -f compose.override.yml up",
+      "where": "compose file compose.override.yml",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "proxy"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose up",
+      "where": "compose file compose.yml",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "proxy"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "[\"fastapi\", \"run\", \"--workers\", \"4\"]",
+      "where": "container start command in backend/Dockerfile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "CMD"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose up -d db mailpit",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "docker"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "uv run bash scripts/prestart.sh",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "uv run fastapi dev",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "bun run dev",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 30,
+          "line_end": 30,
+          "token": "bun"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose run --rm backend bash scripts/prestart.sh",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 60,
+          "line_end": 60,
+          "token": "docker"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose watch",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "docker"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose watch",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 97,
+          "line_end": 97,
+          "token": "docker"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "uv run prek run --all-files",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 137,
+          "line_end": 137,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "vite",
+      "where": "npm script `dev` in frontend/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "\"dev\""
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "bun run --filter frontend dev",
+      "where": "npm script `dev` in package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "\"dev\""
+        }
+      ],
+      "folder": "frontend"
+    },
+    {
+      "category": "run",
+      "command": "email dev --port 3333",
+      "where": "npm script `dev` in packages/react-email/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "\"dev\""
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "bun run --filter emails dev",
+      "where": "npm script `email:dev` in package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "\"email:dev\""
+        }
+      ],
+      "folder": "emails"
+    },
+    {
+      "category": "run",
+      "command": "bun run --filter emails export",
+      "where": "npm script `email:export` in package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 14,
+          "line_end": 14,
+          "token": "\"email:export\""
+        }
+      ],
+      "folder": "emails"
+    },
+    {
+      "category": "run",
+      "command": "vite preview",
+      "where": "npm script `preview` in frontend/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "\"preview\""
+        }
+      ]
+    },
+    {
+      "category": "deploy",
+      "command": "docker compose -f compose.yml -f compose.deploy.yml run --rm backend bash scripts/prestart.sh",
+      "where": "CI job `deploy` in .github/workflows/deploy-docker-compose.yml, step \"Prepare database\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 39,
+          "line_end": 39,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "deploy",
+      "command": "uv run fastapi deploy",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Deploy to FastAPI Cloud\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 51,
+          "line_end": 51,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "deploy",
+      "command": "git config user.name \"pr-push[bot]\"",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Commit and push changes\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 80,
+          "line_end": 80,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "deploy",
+      "command": "uv run python scripts/prepare_release.py prepare \"$BUMP\" --date \"$RELEASE_DATE\"",
+      "where": "CI job `prepare-release` in .github/workflows/prepare-release.yml, step \"Prepare release\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/prepare-release.yml",
+          "line_start": 48,
+          "line_end": 48,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "docker compose down -v --remove-orphans",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "docker compose down -v --remove-orphans",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 40,
+          "line_end": 40,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "docker compose down -v --remove-orphans",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 22,
+          "line_end": 22,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "docker compose down -v --remove-orphans",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "bash scripts/generate-client.sh",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 76,
+          "line_end": 76,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "docker compose down -v --remove-orphans",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 78,
+          "line_end": 78,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "docker compose down -v --remove-orphans",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 82,
+          "line_end": 82,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "uv sync",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml, in backend",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 72,
+          "line_end": 72,
+          "token": "run"
+        }
+      ],
+      "folder": "backend"
+    },
+    {
+      "category": "other",
+      "command": "uv sync",
+      "where": "development.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "email export --outDir ../../backend/app/email-templates",
+      "where": "npm script `export` in packages/react-email/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "\"export\""
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "openapi-ts",
+      "where": "npm script `generate-client` in frontend/package.json",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "\"generate-client\""
+        }
+      ]
+    }
+  ],
+  "get_started": [
+    {
+      "step": "Install",
+      "command": "uv sync",
+      "where": "development.md code block",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "step": "Run",
+      "command": "uv run bash scripts/prestart.sh",
+      "where": "development.md code block",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "development.md",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "uv"
+        }
+      ]
+    },
+    {
+      "step": "Deploy",
+      "command": "uv run fastapi deploy",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Deploy to FastAPI Cloud\"",
+      "derived": false,
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 51,
+          "line_end": 51,
+          "token": "run"
+        }
+      ]
+    }
+  ],
+  "config_names": [
+    {
+      "name": "ADMINER_DESIGN",
+      "where": [
+        "compose.yml service adminer"
+      ],
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 39,
+          "line_end": 39,
+          "token": "ADMINER_DESIGN"
+        }
+      ]
+    },
+    {
+      "name": "ARTIFACT_ID",
+      "where": [
+        ".github/workflows/test-backend.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "ARTIFACT_ID"
+        }
+      ]
+    },
+    {
+      "name": "BASE_BRANCH",
+      "where": [
+        ".github/workflows/bump-pre-commit-hooks.yml (CI env)",
+        ".github/workflows/prepare-release.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/bump-pre-commit-hooks.yml",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "BASE_BRANCH"
+        },
+        {
+          "file": ".github/workflows/prepare-release.yml",
+          "line_start": 60,
+          "line_end": 60,
+          "token": "BASE_BRANCH"
+        }
+      ]
+    },
+    {
+      "name": "BUMP",
+      "where": [
+        ".github/workflows/prepare-release.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/prepare-release.yml",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "BUMP"
+        }
+      ]
+    },
+    {
+      "name": "CAN_PUSH",
+      "where": [
+        ".github/workflows/pre-commit.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "CAN_PUSH"
+        }
+      ]
+    },
+    {
+      "name": "CI",
+      "where": [
+        "compose.override.yml service playwright",
+        "frontend/playwright.config.ts (read in code)"
+      ],
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 95,
+          "line_end": 95,
+          "token": "CI"
+        },
+        {
+          "file": "frontend/playwright.config.ts",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "CI"
+        },
+        {
+          "file": "frontend/playwright.config.ts",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "CI"
+        },
+        {
+          "file": "frontend/playwright.config.ts",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "CI"
+        },
+        {
+          "file": "frontend/playwright.config.ts",
+          "line_start": 25,
+          "line_end": 25,
+          "token": "CI"
+        }
+      ]
+    },
+    {
+      "name": "DATABASE_URL",
+      "where": [
+        ".github/workflows/deploy.yml (CI env)",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "DATABASE_URL"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 64,
+          "line_end": 64,
+          "token": "DATABASE_URL"
+        }
+      ]
+    },
+    {
+      "name": "DOMAIN",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "DOMAIN"
+        }
+      ]
+    },
+    {
+      "name": "EMAILS_FROM_EMAIL",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 28,
+          "line_end": 28,
+          "token": "EMAILS_FROM_EMAIL"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 63,
+          "line_end": 63,
+          "token": "EMAILS_FROM_EMAIL"
+        }
+      ]
+    },
+    {
+      "name": "FASTAPI_CLOUD_APP_ID",
+      "where": [
+        ".github/workflows/deploy.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 54,
+          "line_end": 54,
+          "token": "FASTAPI_CLOUD_APP_ID"
+        }
+      ]
+    },
+    {
+      "name": "FASTAPI_CLOUD_TOKEN",
+      "where": [
+        ".github/workflows/deploy.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 53,
+          "line_end": 53,
+          "token": "FASTAPI_CLOUD_TOKEN"
+        }
+      ]
+    },
+    {
+      "name": "FASTAPI_TIMEOUT_KEEP_ALIVE",
+      "where": [
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 67,
+          "line_end": 67,
+          "token": "FASTAPI_TIMEOUT_KEEP_ALIVE"
+        }
+      ]
+    },
+    {
+      "name": "FIRST_SUPERUSER",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        ".github/workflows/deploy.yml (CI env)",
+        "compose.override.yml service playwright",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "FIRST_SUPERUSER"
+        },
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 48,
+          "line_end": 48,
+          "token": "FIRST_SUPERUSER"
+        },
+        {
+          "file": "compose.override.yml",
+          "line_start": 88,
+          "line_end": 88,
+          "token": "FIRST_SUPERUSER"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 58,
+          "line_end": 58,
+          "token": "FIRST_SUPERUSER"
+        }
+      ]
+    },
+    {
+      "name": "FIRST_SUPERUSER_PASSWORD",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        ".github/workflows/deploy.yml (CI env)",
+        "compose.override.yml service playwright",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 24,
+          "line_end": 24,
+          "token": "FIRST_SUPERUSER_PASSWORD"
+        },
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 49,
+          "line_end": 49,
+          "token": "FIRST_SUPERUSER_PASSWORD"
+        },
+        {
+          "file": "compose.override.yml",
+          "line_start": 89,
+          "line_end": 89,
+          "token": "FIRST_SUPERUSER_PASSWORD"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 59,
+          "line_end": 59,
+          "token": "FIRST_SUPERUSER_PASSWORD"
+        }
+      ]
+    },
+    {
+      "name": "FRONTEND_HOST",
+      "where": [
+        "compose.deploy.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 50,
+          "line_end": 50,
+          "token": "FRONTEND_HOST"
+        }
+      ]
+    },
+    {
+      "name": "GH_TOKEN",
+      "where": [
+        ".github/workflows/bump-pre-commit-hooks.yml (CI env)",
+        ".github/workflows/create-draft-release.yml (CI env)",
+        ".github/workflows/pre-commit.yml (CI env)",
+        ".github/workflows/prepare-release.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/bump-pre-commit-hooks.yml",
+          "line_start": 44,
+          "line_end": 44,
+          "token": "GH_TOKEN"
+        },
+        {
+          "file": ".github/workflows/create-draft-release.yml",
+          "line_start": 44,
+          "line_end": 44,
+          "token": "GH_TOKEN"
+        },
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 79,
+          "line_end": 79,
+          "token": "GH_TOKEN"
+        },
+        {
+          "file": ".github/workflows/prepare-release.yml",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "GH_TOKEN"
+        }
+      ]
+    },
+    {
+      "name": "GITHUB_CONTEXT",
+      "where": [
+        ".github/workflows/bump-pre-commit-hooks.yml (CI env)",
+        ".github/workflows/create-draft-release.yml (CI env)",
+        ".github/workflows/issue-manager.yml (CI env)",
+        ".github/workflows/pre-commit.yml (CI env)",
+        ".github/workflows/prepare-release.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/bump-pre-commit-hooks.yml",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "GITHUB_CONTEXT"
+        },
+        {
+          "file": ".github/workflows/create-draft-release.yml",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "GITHUB_CONTEXT"
+        },
+        {
+          "file": ".github/workflows/issue-manager.yml",
+          "line_start": 24,
+          "line_end": 24,
+          "token": "GITHUB_CONTEXT"
+        },
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "GITHUB_CONTEXT"
+        },
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 109,
+          "line_end": 109,
+          "token": "GITHUB_CONTEXT"
+        }
+      ]
+    },
+    {
+      "name": "MAILPIT_HOST",
+      "where": [
+        "compose.override.yml service playwright"
+      ],
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 92,
+          "line_end": 92,
+          "token": "MAILPIT_HOST"
+        }
+      ]
+    },
+    {
+      "name": "PATH",
+      "where": [
+        "backend/Dockerfile (ENV)",
+        "frontend/Dockerfile.playwright (ENV)"
+      ],
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 39,
+          "line_end": 39,
+          "token": "PATH"
+        },
+        {
+          "file": "frontend/Dockerfile.playwright",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "PATH"
+        }
+      ]
+    },
+    {
+      "name": "PLAYWRIGHT_BASE_URL",
+      "where": [
+        "compose.override.yml service playwright",
+        "frontend/playwright.config.ts (read in code)"
+      ],
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 90,
+          "line_end": 90,
+          "token": "PLAYWRIGHT_BASE_URL"
+        },
+        {
+          "file": "frontend/playwright.config.ts",
+          "line_start": 4,
+          "line_end": 4,
+          "token": "PLAYWRIGHT_BASE_URL"
+        },
+        {
+          "file": "frontend/playwright.config.ts",
+          "line_start": 88,
+          "line_end": 88,
+          "token": "PLAYWRIGHT_BASE_URL"
+        }
+      ]
+    },
+    {
+      "name": "PLAYWRIGHT_HTML_HOST",
+      "where": [
+        "compose.override.yml service playwright"
+      ],
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 94,
+          "line_end": 94,
+          "token": "PLAYWRIGHT_HTML_HOST"
+        }
+      ]
+    },
+    {
+      "name": "POSTGRES_DB",
+      "where": [
+        "compose.yml service db"
+      ],
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "POSTGRES_DB"
+        }
+      ]
+    },
+    {
+      "name": "POSTGRES_PASSWORD",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        "compose.yml service db"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "POSTGRES_PASSWORD"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "POSTGRES_PASSWORD"
+        }
+      ]
+    },
+    {
+      "name": "PROJECT_NAME",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        ".github/workflows/deploy.yml (CI env)",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "PROJECT_NAME"
+        },
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "PROJECT_NAME"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 56,
+          "line_end": 56,
+          "token": "PROJECT_NAME"
+        }
+      ]
+    },
+    {
+      "name": "PUBLISH_COVERAGE",
+      "where": [
+        ".github/workflows/test-backend.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "PUBLISH_COVERAGE"
+        }
+      ]
+    },
+    {
+      "name": "PYTHONUNBUFFERED",
+      "where": [
+        "backend/Dockerfile (ENV)"
+      ],
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "PYTHONUNBUFFERED"
+        }
+      ]
+    },
+    {
+      "name": "RELEASE_DATE",
+      "where": [
+        ".github/workflows/prepare-release.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/prepare-release.yml",
+          "line_start": 47,
+          "line_end": 47,
+          "token": "RELEASE_DATE"
+        }
+      ]
+    },
+    {
+      "name": "SECRET_KEY",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        ".github/workflows/deploy.yml (CI env)",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 22,
+          "line_end": 22,
+          "token": "SECRET_KEY"
+        },
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 47,
+          "line_end": 47,
+          "token": "SECRET_KEY"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 57,
+          "line_end": 57,
+          "token": "SECRET_KEY"
+        }
+      ]
+    },
+    {
+      "name": "SENTRY_DSN",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 30,
+          "line_end": 30,
+          "token": "SENTRY_DSN"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "SENTRY_DSN"
+        }
+      ]
+    },
+    {
+      "name": "SMTP_HOST",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 25,
+          "line_end": 25,
+          "token": "SMTP_HOST"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 60,
+          "line_end": 60,
+          "token": "SMTP_HOST"
+        }
+      ]
+    },
+    {
+      "name": "SMTP_PASSWORD",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "SMTP_PASSWORD"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 62,
+          "line_end": 62,
+          "token": "SMTP_PASSWORD"
+        }
+      ]
+    },
+    {
+      "name": "SMTP_USER",
+      "where": [
+        ".github/workflows/deploy-docker-compose.yml (CI env)",
+        "compose.yml service backend"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "SMTP_USER"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "SMTP_USER"
+        }
+      ]
+    },
+    {
+      "name": "UV_COMPILE_BYTECODE",
+      "where": [
+        "backend/Dockerfile (ENV)"
+      ],
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "UV_COMPILE_BYTECODE"
+        }
+      ]
+    },
+    {
+      "name": "UV_LINK_MODE",
+      "where": [
+        "backend/Dockerfile (ENV)"
+      ],
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "UV_LINK_MODE"
+        }
+      ]
+    },
+    {
+      "name": "VERSION",
+      "where": [
+        ".github/workflows/create-draft-release.yml (CI env)",
+        ".github/workflows/prepare-release.yml (CI env)"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/create-draft-release.yml",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "VERSION"
+        },
+        {
+          "file": ".github/workflows/prepare-release.yml",
+          "line_start": 62,
+          "line_end": 62,
+          "token": "VERSION"
+        }
+      ]
+    },
+    {
+      "name": "VITE_API_URL",
+      "where": [
+        ".github/workflows/deploy.yml (CI env)",
+        "backend/Dockerfile (build ARG)",
+        "compose.override.yml service playwright"
+      ],
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 36,
+          "line_end": 36,
+          "token": "VITE_API_URL"
+        },
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 14,
+          "line_end": 14,
+          "token": "VITE_API_URL"
+        },
+        {
+          "file": "compose.override.yml",
+          "line_start": 91,
+          "line_end": 91,
+          "token": "VITE_API_URL"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "files_seen": 247,
+    "files_read": {
+      "Dockerfile": 2,
+      "README / CONTRIBUTING commands": 1,
+      "compose": 3,
+      "github-actions": 14,
+      "package.json scripts": 3
+    },
+    "components_by_kind": {
+      "ci-pipeline": 14,
+      "compose-service": 10,
+      "container-image": 2
+    },
+    "unknowns": []
+  }
+}

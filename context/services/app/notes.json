@@ -1,0 +1,702 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "unit": "app",
+  "path": "backend",
+  "language": "Python",
+  "frameworks": [
+    "fastapi"
+  ],
+  "kind": "service",
+  "evidence": [
+    {
+      "file": "backend/pyproject.toml",
+      "line_start": 2,
+      "line_end": 2,
+      "token": "app"
+    }
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/v1/items",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/items",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/items/{id}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 99,
+          "line_end": 99,
+          "token": "/{id}"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/items/{id}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 48,
+          "line_end": 48,
+          "token": "/{id}"
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/items/{id}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 75,
+          "line_end": 75,
+          "token": "/{id}"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/login/access-token",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "/login/access-token"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/login/test-token",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "/login/test-token"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/password-recovery-html-content/{email}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 101,
+          "line_end": 101,
+          "token": "/password-recovery-html-content/{email}"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/password-recovery/{email}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 53,
+          "line_end": 53,
+          "token": "/password-recovery/{email}"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/private/users",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/private.py",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "/users/"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/reset-password",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 77,
+          "line_end": 77,
+          "token": "/reset-password/"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/users",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/users",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 55,
+          "line_end": 55,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/users/me",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 132,
+          "line_end": 132,
+          "token": "/me"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 124,
+          "line_end": 124,
+          "token": "/me"
+        }
+      ]
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/users/me",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 81,
+          "line_end": 81,
+          "token": "/me"
+        }
+      ]
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/users/me/password",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 103,
+          "line_end": 103,
+          "token": "/me/password"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/users/signup",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 146,
+          "line_end": 146,
+          "token": "/signup"
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/users/{user_id}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 214,
+          "line_end": 214,
+          "token": "/{user_id}"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/users/{user_id}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 162,
+          "line_end": 162,
+          "token": "/{user_id}"
+        }
+      ]
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/users/{user_id}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 183,
+          "line_end": 183,
+          "token": "/{user_id}"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/utils/health-check",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/utils.py",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "/health-check/"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/utils/test-email",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/utils.py",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "/test-email/"
+        }
+      ]
+    }
+  ],
+  "screens": [],
+  "calls_out": [],
+  "called_by": [],
+  "systems": [
+    {
+      "system": "PostgreSQL",
+      "category": "database",
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 15,
+          "line_end": 15,
+          "token": "psycopg"
+        }
+      ]
+    },
+    {
+      "system": "Sentry",
+      "category": "observability",
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "sentry-sdk"
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "depends_on": [],
+  "uses_data": [
+    {
+      "store": "sqlalchemy (backend/app)",
+      "via": "schema in its folder",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ]
+    }
+  ],
+  "data_stores": [
+    {
+      "store": "sqlalchemy (backend/app)",
+      "dialect": "unknown",
+      "tables": 2,
+      "personal_data_fields": 2,
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ]
+    }
+  ],
+  "deploy": [
+    {
+      "kind": "container-image",
+      "name": "backend/Dockerfile",
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "FROM"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "category": "build",
+      "command": "docker build -f backend/Dockerfile backend",
+      "where": "container image backend/Dockerfile",
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "[\"fastapi\", \"run\", \"--workers\", \"4\"]",
+      "where": "container start command in backend/Dockerfile",
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "CMD"
+        }
+      ]
+    }
+  ],
+  "commands_total": 2,
+  "get_started": [],
+  "ci_settings": [],
+  "settings": [
+    "PATH",
+    "PYTHONUNBUFFERED",
+    "UV_COMPILE_BYTECODE",
+    "UV_LINK_MODE",
+    "VITE_API_URL"
+  ],
+  "rules": [
+    {
+      "kind": "guard",
+      "subject": "_set_default_emails_from",
+      "rule": "checked by _set_default_emails_from()",
+      "evidence": [
+        {
+          "file": "backend/app/core/config.py",
+          "line_start": 51,
+          "line_end": 55,
+          "token": "model_validator"
+        }
+      ]
+    },
+    {
+      "kind": "guard",
+      "subject": "_enforce_non_default_secrets",
+      "rule": "checked by _enforce_non_default_secrets()",
+      "evidence": [
+        {
+          "file": "backend/app/core/config.py",
+          "line_start": 79,
+          "line_end": 88,
+          "token": "model_validator"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "title",
+      "rule": "1 to 255 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 71,
+          "line_end": 71,
+          "token": "title"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "description",
+      "rule": "at most 255 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 72,
+          "line_end": 72,
+          "token": "description"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "title",
+      "rule": "1 to 255 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 82,
+          "line_end": 82,
+          "token": "title"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "description",
+      "rule": "at most 255 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 83,
+          "line_end": 83,
+          "token": "description"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "new_password",
+      "rule": "8 to 128 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 126,
+          "line_end": 126,
+          "token": "new_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "DATABASE_URL",
+      "rule": "checked by _use_psycopg_driver()",
+      "evidence": [
+        {
+          "file": "backend/app/core/config.py",
+          "line_start": 33,
+          "line_end": 40,
+          "token": "field_validator"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "current_password",
+      "rule": "8 to 128 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "current_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "new_password",
+      "rule": "8 to 128 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 47,
+          "line_end": 47,
+          "token": "new_password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "email",
+      "rule": "at most 255 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 14,
+          "line_end": 14,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "full_name",
+      "rule": "at most 255 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "full_name"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "password",
+      "rule": "8 to 128 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 22,
+          "line_end": 22,
+          "token": "password"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "email",
+      "rule": "at most 255 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "password",
+      "rule": "8 to 128 characters",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "password"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Item",
+      "description": "",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ]
+    },
+    {
+      "term": "User",
+      "description": "",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 51,
+          "line_end": 51,
+          "token": "User"
+        }
+      ]
+    }
+  ],
+  "test_frameworks": [],
+  "test_folders": [
+    "backend/tests"
+  ],
+  "conventions": [
+    {
+      "tool": "Ruff",
+      "file": "backend/pyproject.toml",
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 40,
+          "line_end": 40,
+          "token": "[tool.ruff]"
+        }
+      ]
+    },
+    {
+      "tool": "mypy",
+      "file": "backend/pyproject.toml",
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 36,
+          "line_end": 36,
+          "token": "[tool.mypy]"
+        }
+      ]
+    },
+    {
+      "tool": "pre-commit hooks",
+      "file": ".pre-commit-config.yaml",
+      "evidence": [
+        {
+          "file": ".pre-commit-config.yaml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "#"
+        }
+      ]
+    }
+  ],
+  "not_determined": [],
+  "slug": "app"
+}

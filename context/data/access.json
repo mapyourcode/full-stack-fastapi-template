@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "medium",
+  "method": "static trace from each endpoint's handler, following function calls by name a few levels deep, to lines that read or write a known table, plus tables whose foreign key cascades a delete (marked 'cascade from'); links reached only inside an error branch or an if block are marked, and the columns a write sets are listed when the statement spells them out; a lead to confirm, not a proof",
+  "rows": [
+    {
+      "service": "app",
+      "method": "POST",
+      "path": "/api/v1/items",
+      "table": "item",
+      "store": "sqlalchemy (backend/app)",
+      "op": "write",
+      "action": "update",
+      "via": "create_item",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 69,
+          "line_end": 69,
+          "token": "session.add(item"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "DELETE",
+      "path": "/api/v1/items/{id}",
+      "table": "item",
+      "store": "sqlalchemy (backend/app)",
+      "op": "write",
+      "action": "delete",
+      "via": "delete_item",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 111,
+          "line_end": 111,
+          "token": "session.delete(item"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "PUT",
+      "path": "/api/v1/items/{id}",
+      "table": "item",
+      "store": "sqlalchemy (backend/app)",
+      "op": "write",
+      "action": "update",
+      "via": "update_item",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 93,
+          "line_end": 93,
+          "token": "session.add(item"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "DELETE",
+      "path": "/api/v1/users/{user_id}",
+      "table": "item",
+      "store": "sqlalchemy (backend/app)",
+      "op": "write",
+      "action": "delete",
+      "via": "delete_user",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 228,
+          "line_end": 228,
+          "token": "delete(Item"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "GET",
+      "path": "/api/v1/items",
+      "table": "item",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "read_items",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 25,
+          "line_end": 25,
+          "token": "select(Item"
+        }
+      ],
+      "condition": "if current_user.is_superuser"
+    },
+    {
+      "service": "app",
+      "method": "POST",
+      "path": "/api/v1/private/users",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "write",
+      "action": "create",
+      "via": "create_user",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/private.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "session.add(user"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "DELETE",
+      "path": "/api/v1/users/{user_id}",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "write",
+      "action": "delete",
+      "via": "delete_user",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 230,
+          "line_end": 230,
+          "token": "session.delete(user"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "POST",
+      "path": "/api/v1/login/access-token",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "login_access_token -> authenticate -> get_user_by_email",
+      "evidence": [
+        {
+          "file": "backend/app/crud.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "select(User"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "POST",
+      "path": "/api/v1/password-recovery-html-content/{email}",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "recover_password_html_content -> get_user_by_email",
+      "evidence": [
+        {
+          "file": "backend/app/crud.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "select(User"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "POST",
+      "path": "/api/v1/password-recovery/{email}",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "recover_password -> get_user_by_email",
+      "evidence": [
+        {
+          "file": "backend/app/crud.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "select(User"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "POST",
+      "path": "/api/v1/reset-password",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "reset_password -> get_user_by_email",
+      "evidence": [
+        {
+          "file": "backend/app/crud.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "select(User"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "GET",
+      "path": "/api/v1/users",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "read_users",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "select(User"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "POST",
+      "path": "/api/v1/users",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "create_user -> get_user_by_email",
+      "evidence": [
+        {
+          "file": "backend/app/crud.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "select(User"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "PATCH",
+      "path": "/api/v1/users/me",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "update_user_me -> get_user_by_email",
+      "evidence": [
+        {
+          "file": "backend/app/crud.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "select(User"
+        }
+      ],
+      "condition": "if user_in.email"
+    },
+    {
+      "service": "app",
+      "method": "POST",
+      "path": "/api/v1/users/signup",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "register_user -> get_user_by_email",
+      "evidence": [
+        {
+          "file": "backend/app/crud.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "select(User"
+        }
+      ]
+    },
+    {
+      "service": "app",
+      "method": "PATCH",
+      "path": "/api/v1/users/{user_id}",
+      "table": "user",
+      "store": "sqlalchemy (backend/app)",
+      "op": "read",
+      "action": "read",
+      "via": "update_user -> get_user_by_email",
+      "evidence": [
+        {
+          "file": "backend/app/crud.py",
+          "line_start": 35,
+          "line_end": 35,
+          "token": "select(User"
+        }
+      ],
+      "condition": "if user_in.email"
+    }
+  ]
+}

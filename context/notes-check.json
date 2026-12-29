@@ -1,0 +1,1405 @@
+{
+  "schema_version": 1,
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "medium",
+  "method": "each claim is compared with the pack's own inventory by name and path, a parameter on either side matching anything, a relative endpoint path by its tail; nothing is inferred and no model is called",
+  "notes": {
+    "files": 3,
+    "ai_files": 0,
+    "readme_files": 3,
+    "docs_files": 0,
+    "copies": 0,
+    "claims": 45,
+    "withheld_for_privacy": 0
+  },
+  "files": [
+    {
+      "path": "development.md",
+      "kind": "readme",
+      "lines": 138,
+      "mentions": {
+        "endpoints": 0,
+        "tables": 0,
+        "personal_data": 0,
+        "outside_systems": 2,
+        "commands": 5
+      }
+    },
+    {
+      "path": "README.md",
+      "kind": "readme",
+      "lines": 88,
+      "mentions": {
+        "endpoints": 0,
+        "tables": 0,
+        "personal_data": 0,
+        "outside_systems": 1,
+        "commands": 0
+      }
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "kind": "readme",
+      "lines": 68,
+      "mentions": {
+        "endpoints": 0,
+        "tables": 0,
+        "personal_data": 0,
+        "outside_systems": 0,
+        "commands": 0
+      }
+    }
+  ],
+  "categories": [
+    {
+      "category": "endpoints",
+      "in_code": 23,
+      "mentioned": 0,
+      "not_in_notes": 23,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 0,
+        "docs": 0
+      },
+      "claims": 0,
+      "matched_claims": 0,
+      "unmatched_claims": 0
+    },
+    {
+      "category": "tables",
+      "in_code": 2,
+      "mentioned": 0,
+      "not_in_notes": 2,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 0,
+        "docs": 0
+      },
+      "claims": 0,
+      "matched_claims": 0,
+      "unmatched_claims": 0
+    },
+    {
+      "category": "personal_data",
+      "in_code": 1,
+      "mentioned": 0,
+      "not_in_notes": 1,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 0,
+        "docs": 0
+      },
+      "claims": 0,
+      "matched_claims": 0,
+      "unmatched_claims": 0
+    },
+    {
+      "category": "outside_systems",
+      "in_code": 3,
+      "mentioned": 2,
+      "not_in_notes": 1,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 2,
+        "docs": 0
+      },
+      "claims": 3,
+      "matched_claims": 3,
+      "unmatched_claims": 0
+    },
+    {
+      "category": "commands",
+      "in_code": 48,
+      "mentioned": 5,
+      "not_in_notes": 43,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 5,
+        "docs": 0
+      },
+      "claims": 14,
+      "matched_claims": 4,
+      "unmatched_claims": 10
+    }
+  ],
+  "mentioned": [
+    {
+      "category": "outside_systems",
+      "value": "PostgreSQL",
+      "where": "fastapi-full-stack-template",
+      "evidence": [
+        {
+          "file": ".env",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "POSTGRES_PASSWORD"
+        }
+      ],
+      "notes": [
+        {
+          "file": "README.md",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "PostgreSQL"
+        },
+        {
+          "file": "development.md",
+          "line_start": 5,
+          "line_end": 5,
+          "token": "PostgreSQL"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "outside_systems",
+      "value": "SMTP email server",
+      "where": "fastapi-full-stack-template",
+      "evidence": [
+        {
+          "file": ".env",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "SMTP_HOST"
+        }
+      ],
+      "notes": [
+        {
+          "file": "development.md",
+          "line_start": 102,
+          "line_end": 102,
+          "token": "SMTP"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "uv sync",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml, in backend",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 72,
+          "line_end": 72,
+          "token": "run"
+        }
+      ],
+      "detail": "other",
+      "notes": [
+        {
+          "file": "development.md",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "uv sync"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "uv run bash scripts/prestart.sh",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Prepare database\", in backend",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 42,
+          "line_end": 42,
+          "token": "run"
+        }
+      ],
+      "detail": "run",
+      "notes": [
+        {
+          "file": "development.md",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "uv run bash scripts/prestart.sh"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "uv sync --all-packages",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Install backend dependencies\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 57,
+          "line_end": 57,
+          "token": "run"
+        }
+      ],
+      "detail": "install",
+      "notes": [
+        {
+          "file": "development.md",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "uv sync"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "docker compose run --rm backend bash scripts/prestart.sh",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "run"
+        }
+      ],
+      "detail": "run",
+      "notes": [
+        {
+          "file": "development.md",
+          "line_start": 60,
+          "line_end": 60,
+          "token": "docker compose run --rm backend bash scripts/prestart.sh"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "docker compose up",
+      "where": "compose file compose.yml",
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "proxy"
+        }
+      ],
+      "detail": "run",
+      "notes": [
+        {
+          "file": "development.md",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "docker compose up -d db mailpit"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    }
+  ],
+  "not_in_notes": [
+    {
+      "category": "endpoints",
+      "value": "GET /api/v1/items",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/items",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "DELETE /api/v1/items/{id}",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 99,
+          "line_end": 99,
+          "token": "/{id}"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /api/v1/items/{id}",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 48,
+          "line_end": 48,
+          "token": "/{id}"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "PUT /api/v1/items/{id}",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/items.py",
+          "line_start": 75,
+          "line_end": 75,
+          "token": "/{id}"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/login/access-token",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "/login/access-token"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/login/test-token",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "/login/test-token"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/password-recovery-html-content/{email}",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 101,
+          "line_end": 101,
+          "token": "/password-recovery-html-content/{email}"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/password-recovery/{email}",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 53,
+          "line_end": 53,
+          "token": "/password-recovery/{email}"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/private/users",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/private.py",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "/users/"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/reset-password",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/login.py",
+          "line_start": 77,
+          "line_end": 77,
+          "token": "/reset-password/"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /api/v1/users",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/users",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 55,
+          "line_end": 55,
+          "token": "/"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "DELETE /api/v1/users/me",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 132,
+          "line_end": 132,
+          "token": "/me"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /api/v1/users/me",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 124,
+          "line_end": 124,
+          "token": "/me"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "PATCH /api/v1/users/me",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 81,
+          "line_end": 81,
+          "token": "/me"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "PATCH /api/v1/users/me/password",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 103,
+          "line_end": 103,
+          "token": "/me/password"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/users/signup",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 146,
+          "line_end": 146,
+          "token": "/signup"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "DELETE /api/v1/users/{user_id}",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 214,
+          "line_end": 214,
+          "token": "/{user_id}"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /api/v1/users/{user_id}",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 162,
+          "line_end": 162,
+          "token": "/{user_id}"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "PATCH /api/v1/users/{user_id}",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/users.py",
+          "line_start": 183,
+          "line_end": 183,
+          "token": "/{user_id}"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /api/v1/utils/health-check",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/utils.py",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "/health-check/"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /api/v1/utils/test-email",
+      "where": "app",
+      "evidence": [
+        {
+          "file": "backend/app/api/routes/utils.py",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "/test-email/"
+        }
+      ]
+    },
+    {
+      "category": "tables",
+      "value": "item",
+      "where": "sqlalchemy (backend/app)",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ]
+    },
+    {
+      "category": "tables",
+      "value": "user",
+      "where": "sqlalchemy (backend/app)",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 51,
+          "line_end": 51,
+          "token": "User"
+        }
+      ]
+    },
+    {
+      "category": "personal_data",
+      "value": "user",
+      "where": "sqlalchemy (backend/app)",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 51,
+          "line_end": 51,
+          "token": "User"
+        }
+      ],
+      "detail": "2 personal-data columns: email, full_name"
+    },
+    {
+      "category": "outside_systems",
+      "value": "Sentry",
+      "where": "fastapi-full-stack-template",
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "SENTRY_DSN"
+        }
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "uv run fastapi deploy",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Deploy to FastAPI Cloud\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 51,
+          "line_end": 51,
+          "token": "run"
+        }
+      ],
+      "detail": "deploy"
+    },
+    {
+      "category": "commands",
+      "value": "bun run --filter frontend build",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Build frontend\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "run"
+        }
+      ],
+      "detail": "build"
+    },
+    {
+      "category": "commands",
+      "value": "docker build -f backend/Dockerfile backend",
+      "where": "container image backend/Dockerfile",
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "FROM"
+        }
+      ],
+      "detail": "build"
+    },
+    {
+      "category": "commands",
+      "value": "docker build -f frontend/Dockerfile.playwright frontend",
+      "where": "container image frontend/Dockerfile.playwright",
+      "evidence": [
+        {
+          "file": "frontend/Dockerfile.playwright",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "FROM"
+        }
+      ],
+      "detail": "build"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose -f compose.yml -f compose.deploy.yml build",
+      "where": "CI job `deploy` in .github/workflows/deploy-docker-compose.yml, step \"Build\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "run"
+        }
+      ],
+      "detail": "build"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose build",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "run"
+        }
+      ],
+      "detail": "build"
+    },
+    {
+      "category": "commands",
+      "value": "email build",
+      "where": "npm script `build` in packages/react-email/package.json",
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "\"build\""
+        }
+      ],
+      "detail": "build"
+    },
+    {
+      "category": "commands",
+      "value": "tsc -p tsconfig.build.json && vite build",
+      "where": "npm script `build` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "\"build\""
+        }
+      ],
+      "detail": "build"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose -f compose.yml -f compose.deploy.yml run --rm backend bash scripts/prestart.sh",
+      "where": "CI job `deploy` in .github/workflows/deploy-docker-compose.yml, step \"Prepare database\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 39,
+          "line_end": 39,
+          "token": "run"
+        }
+      ],
+      "detail": "deploy"
+    },
+    {
+      "category": "commands",
+      "value": "git config user.name \"pr-push[bot]\"",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Commit and push changes\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 80,
+          "line_end": 80,
+          "token": "run"
+        }
+      ],
+      "detail": "deploy"
+    },
+    {
+      "category": "commands",
+      "value": "uv run python scripts/prepare_release.py prepare \"$BUMP\" --date \"$RELEASE_DATE\"",
+      "where": "CI job `prepare-release` in .github/workflows/prepare-release.yml, step \"Prepare release\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/prepare-release.yml",
+          "line_start": 48,
+          "line_end": 48,
+          "token": "run"
+        }
+      ],
+      "detail": "deploy"
+    },
+    {
+      "category": "commands",
+      "value": "bun ci",
+      "where": "CI job `deploy` in .github/workflows/deploy.yml, step \"Install frontend dependencies\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy.yml",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "run"
+        }
+      ],
+      "detail": "install"
+    },
+    {
+      "category": "commands",
+      "value": "biome check --write --unsafe --no-errors-on-unmatched --files-ignore-unknown=true ./",
+      "where": "npm script `lint` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "\"lint\""
+        }
+      ],
+      "detail": "lint"
+    },
+    {
+      "category": "commands",
+      "value": "bun run --filter frontend lint",
+      "where": "npm script `lint` in package.json",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "\"lint\""
+        }
+      ],
+      "detail": "lint"
+    },
+    {
+      "category": "commands",
+      "value": "total=$(uv run coverage report --format=total --precision=2 --fail-under=0)",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml, step \"Generate coverage summary\", in backend",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 43,
+          "line_end": 43,
+          "token": "run"
+        }
+      ],
+      "detail": "lint"
+    },
+    {
+      "category": "commands",
+      "value": "bash scripts/generate-client.sh",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 76,
+          "line_end": 76,
+          "token": "run"
+        }
+      ],
+      "detail": "other"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose down -v --remove-orphans",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "run"
+        }
+      ],
+      "detail": "other"
+    },
+    {
+      "category": "commands",
+      "value": "email export --outDir ../../backend/app/email-templates",
+      "where": "npm script `export` in packages/react-email/package.json",
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "\"export\""
+        }
+      ],
+      "detail": "other"
+    },
+    {
+      "category": "commands",
+      "value": "openapi-ts",
+      "where": "npm script `generate-client` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "\"generate-client\""
+        }
+      ],
+      "detail": "other"
+    },
+    {
+      "category": "commands",
+      "value": "[\"fastapi\", \"run\", \"--workers\", \"4\"]",
+      "where": "container start command in backend/Dockerfile",
+      "evidence": [
+        {
+          "file": "backend/Dockerfile",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "CMD"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "bun run --filter emails dev",
+      "where": "npm script `email:dev` in package.json",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "\"email:dev\""
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "bun run --filter emails export",
+      "where": "npm script `email:export` in package.json",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 14,
+          "line_end": 14,
+          "token": "\"email:export\""
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "bun run --filter frontend dev",
+      "where": "npm script `dev` in package.json",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "\"dev\""
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose -f compose.deploy.yml up",
+      "where": "compose file compose.deploy.yml",
+      "evidence": [
+        {
+          "file": "compose.deploy.yml",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "proxy"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose -f compose.override.yml up",
+      "where": "compose file compose.override.yml",
+      "evidence": [
+        {
+          "file": "compose.override.yml",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "proxy"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose -f compose.yml -f compose.deploy.yml up -d",
+      "where": "CI job `deploy` in .github/workflows/deploy-docker-compose.yml, step \"Start application\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/deploy-docker-compose.yml",
+          "line_start": 41,
+          "line_end": 41,
+          "token": "run"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose up -d --wait backend adminer",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 24,
+          "line_end": 24,
+          "token": "run"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose up -d --wait db mailpit",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "run"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "email dev --port 3333",
+      "where": "npm script `dev` in packages/react-email/package.json",
+      "evidence": [
+        {
+          "file": "packages/react-email/package.json",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "\"dev\""
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "uv run bash scripts/tests-start.sh \"Coverage for ${{ github.sha }}\"",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml, step \"Run tests\", in backend",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "run"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "uv run coverage report --fail-under=90",
+      "where": "CI job `test-backend` in .github/workflows/test-backend.yml, step \"Coverage report\", in backend",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-backend.yml",
+          "line_start": 68,
+          "line_end": 68,
+          "token": "run"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "uv run prek run --from-ref origin/${GITHUB_BASE_REF} --to-ref HEAD --show-diff-on-failure",
+      "where": "CI job `pre-commit` in .github/workflows/pre-commit.yml, step \"Run prek - pre-commit\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/pre-commit.yml",
+          "line_start": 62,
+          "line_end": 62,
+          "token": "run"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "uv run prek update --freeze --cooldown-days 7",
+      "where": "CI job `bump-pre-commit-hooks` in .github/workflows/bump-pre-commit-hooks.yml, step \"Bump pre-commit hooks\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/bump-pre-commit-hooks.yml",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "run"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "vite",
+      "where": "npm script `dev` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "\"dev\""
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "vite preview",
+      "where": "npm script `preview` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "\"preview\""
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "bun run --filter frontend test",
+      "where": "npm script `test` in package.json",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "\"test\""
+        }
+      ],
+      "detail": "test"
+    },
+    {
+      "category": "commands",
+      "value": "bun run --filter frontend test:ui",
+      "where": "npm script `test:ui` in package.json",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "\"test:ui\""
+        }
+      ],
+      "detail": "test"
+    },
+    {
+      "category": "commands",
+      "value": "bunx playwright merge-reports --reporter html ./all-blob-reports",
+      "where": "CI job `merge-playwright-reports` in .github/workflows/playwright.yml, step \"Merge into HTML Report\", in frontend",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 116,
+          "line_end": 116,
+          "token": "run"
+        }
+      ],
+      "detail": "test"
+    },
+    {
+      "category": "commands",
+      "value": "bunx playwright test",
+      "where": "npm script `test` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "\"test\""
+        }
+      ],
+      "detail": "test"
+    },
+    {
+      "category": "commands",
+      "value": "bunx playwright test --ui",
+      "where": "npm script `test:ui` in frontend/package.json",
+      "evidence": [
+        {
+          "file": "frontend/package.json",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "\"test:ui\""
+        }
+      ],
+      "detail": "test"
+    },
+    {
+      "category": "commands",
+      "value": "curl http://localhost:8000",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml, step \"Test frontend is up\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 28,
+          "line_end": 28,
+          "token": "run"
+        }
+      ],
+      "detail": "test"
+    },
+    {
+      "category": "commands",
+      "value": "curl http://localhost:8000/api/v1/utils/health-check",
+      "where": "CI job `test-docker-compose` in .github/workflows/test-docker-compose.yml, step \"Test backend is up\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/test-docker-compose.yml",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "run"
+        }
+      ],
+      "detail": "test"
+    },
+    {
+      "category": "commands",
+      "value": "docker compose run --rm playwright bunx playwright test --fail-on-flaky-tests --trace=retain-on-failure --shard=${{ matrix.shardIndex }}/${{ matrix.shardTotal }}",
+      "where": "CI job `test-playwright` in .github/workflows/playwright.yml, step \"Run Playwright tests\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/playwright.yml",
+          "line_start": 81,
+          "line_end": 81,
+          "token": "run"
+        }
+      ],
+      "detail": "test"
+    }
+  ],
+  "stale": [],
+  "unmatched": [
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "uv run fastapi dev",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 23,
+        "line_end": 23,
+        "token": "uv run fastapi dev"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "bun install",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 29,
+        "line_end": 29,
+        "token": "bun install"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "bun run dev",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 30,
+        "line_end": 30,
+        "token": "bun run dev"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "bun run build",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 50,
+        "line_end": 50,
+        "token": "bun run build"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "paths",
+      "kind": "folder",
+      "value": "backend/app/frontend",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 53,
+        "line_end": 53,
+        "token": "backend/app/frontend"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "docker compose watch",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 61,
+        "line_end": 61,
+        "token": "docker compose watch"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "docker compose logs",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 78,
+        "line_end": 78,
+        "token": "docker compose logs"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "docker compose logs backend",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 78,
+        "line_end": 78,
+        "token": "docker compose logs backend"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "uv run prek install -f",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 119,
+        "line_end": 119,
+        "token": "uv run prek install -f"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "git commit",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 127,
+        "line_end": 127,
+        "token": "git commit"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "uv run prek run --all-files",
+      "evidence": {
+        "file": "development.md",
+        "line_start": 137,
+        "line_end": 137,
+        "token": "uv run prek run --all-files"
+      },
+      "file_kind": "readme"
+    }
+  ],
+  "summary": {
+    "stale": 0,
+    "unmatched": 11,
+    "mentioned": 7,
+    "not_in_notes": 70
+  }
+}

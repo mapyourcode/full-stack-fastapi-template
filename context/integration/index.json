@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "layer": "integration",
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "high",
+  "sources": [
+    ".env",
+    "backend/pyproject.toml",
+    "compose.override.yml",
+    "compose.yml",
+    "frontend/playwright.config.ts"
+  ],
+  "units": [
+    {
+      "name": "fastapi-full-stack-template",
+      "path": ".",
+      "aliases": []
+    },
+    {
+      "name": "app",
+      "path": "backend",
+      "aliases": [
+        "backend"
+      ]
+    },
+    {
+      "name": "frontend",
+      "path": "frontend",
+      "aliases": []
+    },
+    {
+      "name": "emails",
+      "path": "packages/react-email",
+      "aliases": [
+        "react-email"
+      ]
+    }
+  ],
+  "uses": [
+    {
+      "unit": "fastapi-full-stack-template",
+      "unit_path": ".",
+      "system": "PostgreSQL",
+      "category": "database",
+      "level": "configured",
+      "via": [
+        "setting POSTGRES_PASSWORD",
+        "image postgres:18",
+        "setting POSTGRES_DB"
+      ],
+      "evidence": [
+        {
+          "file": ".env",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "POSTGRES_PASSWORD"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "postgres:18"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "POSTGRES_PASSWORD"
+        },
+        {
+          "file": "compose.yml",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "POSTGRES_DB"
+        }
+      ]
+    },
+    {
+      "unit": "fastapi-full-stack-template",
+      "unit_path": ".",
+      "system": "SMTP email server",
+      "category": "email",
+      "level": "configured",
+      "via": [
+        "setting SMTP_HOST",
+        "setting SMTP_TLS",
+        "setting SMTP_PORT",
+        "setting SMTP_USER",
+        "setting SMTP_PASSWORD"
+      ],
+      "evidence": [
+        {
+          "file": ".env",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "SMTP_HOST"
+        },
+        {
+          "file": ".env",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SMTP_TLS"
+        },
+        {
+          "file": ".env",
+          "line_start": 14,
+          "line_end": 14,
+          "token": "SMTP_PORT"
+        },
+        {
+          "file": "compose.override.yml",
+          "line_start": 67,
+          "line_end": 67,
+          "token": "SMTP_HOST"
+        },
+        {
+          "file": "compose.override.yml",
+          "line_start": 68,
+          "line_end": 68,
+          "token": "SMTP_PORT"
+        }
+      ]
+    },
+    {
+      "unit": "fastapi-full-stack-template",
+      "unit_path": ".",
+      "system": "Sentry",
+      "category": "observability",
+      "level": "configured",
+      "via": [
+        "setting SENTRY_DSN"
+      ],
+      "evidence": [
+        {
+          "file": "compose.yml",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "SENTRY_DSN"
+        }
+      ]
+    },
+    {
+      "unit": "app",
+      "unit_path": "backend",
+      "system": "PostgreSQL",
+      "category": "database",
+      "level": "called",
+      "via": [
+        "dependency psycopg"
+      ],
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 15,
+          "line_end": 15,
+          "token": "psycopg"
+        }
+      ]
+    },
+    {
+      "unit": "app",
+      "unit_path": "backend",
+      "system": "Sentry",
+      "category": "observability",
+      "level": "called",
+      "via": [
+        "dependency sentry-sdk"
+      ],
+      "evidence": [
+        {
+          "file": "backend/pyproject.toml",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "sentry-sdk"
+        }
+      ]
+    }
+  ],
+  "calls": [],
+  "events": [],
+  "outside_addresses": [
+    {
+      "unit": "frontend",
+      "unit_path": "frontend",
+      "setting": "PLAYWRIGHT_BASE_URL",
+      "via": [
+        "setting name"
+      ],
+      "evidence": [
+        {
+          "file": "frontend/playwright.config.ts",
+          "line_start": 4,
+          "line_end": 4,
+          "token": "PLAYWRIGHT_BASE_URL"
+        },
+        {
+          "file": "frontend/playwright.config.ts",
+          "line_start": 88,
+          "line_end": 88,
+          "token": "PLAYWRIGHT_BASE_URL"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "files_seen": 247,
+    "files_read": {
+      "http call sites": 0,
+      "manifests": 4,
+      "outside-system signals": 14,
+      "source files": 124
+    },
+    "notes": [],
+    "unknowns": []
+  }
+}

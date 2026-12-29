@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "layer": "data",
+  "repo": "full-stack-fastapi-template",
+  "generated_at": "2026-12-28T16:36:01Z",
+  "engine_version": "0.1.0",
+  "confidence": "high",
+  "sources": [
+    "backend/app"
+  ],
+  "stores": [
+    {
+      "name": "sqlalchemy (backend/app)",
+      "kind": "sqlalchemy",
+      "dialect": "unknown",
+      "path": "backend/app",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "Item"
+        }
+      ],
+      "notes": [
+        "2 mapped class(es); tables as their __tablename__ names them",
+        "5 Alembic migration file(s) are the history of these tables; not replayed"
+      ],
+      "tables": [
+        {
+          "schema": "",
+          "name": "item",
+          "model": "Item",
+          "evidence": [
+            {
+              "file": "backend/app/models.py",
+              "line_start": 87,
+              "line_end": 87,
+              "token": "Item"
+            }
+          ],
+          "columns": [
+            {
+              "name": "title",
+              "type": "str",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 71,
+                  "line_end": 71,
+                  "token": "title"
+                }
+              ]
+            },
+            {
+              "name": "description",
+              "type": "str | None",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 72,
+                  "line_end": 72,
+                  "token": "description"
+                }
+              ]
+            },
+            {
+              "name": "id",
+              "type": "UUID",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 88,
+                  "line_end": 88,
+                  "token": "id"
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime | None",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 89,
+                  "line_end": 89,
+                  "token": "created_at"
+                }
+              ]
+            },
+            {
+              "name": "owner_id",
+              "type": "UUID",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 90,
+                  "line_end": 90,
+                  "token": "owner_id"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": [
+            {
+              "columns": [
+                "owner_id"
+              ],
+              "references": {
+                "schema": "",
+                "table": "user",
+                "columns": [
+                  "id"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 90,
+                  "line_end": 90,
+                  "token": "owner_id"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "schema": "",
+          "name": "user",
+          "model": "User",
+          "evidence": [
+            {
+              "file": "backend/app/models.py",
+              "line_start": 51,
+              "line_end": 51,
+              "token": "User"
+            }
+          ],
+          "columns": [
+            {
+              "name": "email",
+              "type": "EmailStr",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 14,
+                  "line_end": 14,
+                  "token": "email"
+                }
+              ]
+            },
+            {
+              "name": "is_active",
+              "type": "bool",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 15,
+                  "line_end": 15,
+                  "token": "is_active"
+                }
+              ]
+            },
+            {
+              "name": "is_superuser",
+              "type": "bool",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 16,
+                  "line_end": 16,
+                  "token": "is_superuser"
+                }
+              ]
+            },
+            {
+              "name": "full_name",
+              "type": "str | None",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 17,
+                  "line_end": 17,
+                  "token": "full_name"
+                }
+              ]
+            },
+            {
+              "name": "id",
+              "type": "UUID",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 52,
+                  "line_end": 52,
+                  "token": "id"
+                }
+              ]
+            },
+            {
+              "name": "hashed_password",
+              "type": "str",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 53,
+                  "line_end": 53,
+                  "token": "hashed_password"
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime | None",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "backend/app/models.py",
+                  "line_start": 54,
+                  "line_end": 54,
+                  "token": "created_at"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": []
+        }
+      ]
+    }
+  ],
+  "pii": [
+    {
+      "store": "sqlalchemy (backend/app)",
+      "schema": "",
+      "table": "user",
+      "column": "email",
+      "category": "contact",
+      "rule": "contact.email",
+      "reason": "email address",
+      "matched": "email",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 14,
+          "line_end": 14,
+          "token": "email"
+        }
+      ]
+    },
+    {
+      "store": "sqlalchemy (backend/app)",
+      "schema": "",
+      "table": "user",
+      "column": "full_name",
+      "category": "name",
+      "rule": "person.name",
+      "reason": "a person's name",
+      "matched": "full name",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "full_name"
+        }
+      ]
+    }
+  ],
+  "credentials": [
+    {
+      "store": "sqlalchemy (backend/app)",
+      "schema": "",
+      "table": "user",
+      "column": "hashed_password",
+      "category": "credential",
+      "rule": "credential.password",
+      "reason": "password or password hash",
+      "matched": "password",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "backend/app/models.py",
+          "line_start": 53,
+          "line_end": 53,
+          "token": "hashed_password"
+        }
+      ]
+    }
+  ],
+  "secrets_in_code": [],
+  "coverage": {
+    "files_seen": 247,
+    "files_read": {
+      "python (alembic migrations, history of the models)": 5,
+      "python (sqlalchemy models)": 7
+    },
+    "stores": 1,
+    "tables": 2,
+    "columns": 12,
+    "foreign_keys": 1,
+    "unknowns": []
+  }
+}
